@@ -1,15 +1,15 @@
 {
-  "at": "2026-11-27T16:45:55+00:00",
+  "at": "2026-11-28T15:38:07+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
   "new_keywords": [
-    "open source notion alternative github",
-    "open source alternative"
+    "free llm api key",
+    "free hosting for static pages"
   ],
   "published": [
-    "open-source-notion-alternative-github",
-    "open-source-alternative"
+    "free-llm-api-key",
+    "free-hosting-for-static-pages"
   ],
   "refreshed": [
     "free-llm-api-no-credit-card"
@@ -26,10 +26,12 @@
     "free-custom-domain-hosting": 100,
     "free-custom-domain-website": 89,
     "free-google-hosting-for-static-sites": 100,
+    "free-hosting-for-static-pages": 100,
     "free-hosting-for-static-website": 100,
     "free-llm-api-claude": 100,
     "free-llm-api-github-repo": 100,
     "free-llm-api-github": 100,
+    "free-llm-api-key": 100,
     "free-llm-api-no-credit-card": 100,
     "free-llm-api-providers": 100,
     "free-llm-api-resources-github": 100,
@@ -250,10 +252,6 @@
       "channels": {}
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-11-21T14:44:18+00:00",
-      "channels": {}
-    },
-    {
       "id": "free-api-for-developers-without-key:published-2026-11-22T14:40:35+00:00",
       "channels": {}
     },
@@ -315,26 +313,38 @@
     },
     {
       "id": "open-source-notion-alternative-github:published-2026-11-27T16:46:23+00:00",
-      "channels": {
-        "rss": "ok (listed in feed.xml (built into the site))"
-      }
+      "channels": {}
     },
     {
       "id": "open-source-alternative:published-2026-11-27T16:46:23+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-11-27T16:46:23+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-llm-api-key:published-2026-11-28T15:38:25+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-11-27T16:46:23+00:00",
+      "id": "free-hosting-for-static-pages:published-2026-11-28T15:38:25+00:00",
+      "channels": {
+        "rss": "ok (listed in feed.xml (built into the site))"
+      }
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-11-28T15:38:25+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     }
   ],
   "build": {
-    "pages": 135,
-    "posts": 52,
+    "pages": 139,
+    "posts": 54,
     "site_dir": "/home/runner/work/Abhishek-s-Repository-/Abhishek-s-Repository-/autopilot-blog/site"
   },
   "errors": []
