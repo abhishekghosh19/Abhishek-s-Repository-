@@ -1,15 +1,15 @@
 {
-  "at": "2026-11-28T15:38:07+00:00",
+  "at": "2026-11-29T15:39:20+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
   "new_keywords": [
-    "free llm api key",
-    "free hosting for static pages"
+    "free llm api claude plugin",
+    "free llm api claude code"
   ],
   "published": [
-    "free-llm-api-key",
-    "free-hosting-for-static-pages"
+    "free-llm-api-claude-plugin",
+    "free-llm-api-claude-code"
   ],
   "refreshed": [
     "free-llm-api-no-credit-card"
@@ -28,6 +28,8 @@
     "free-google-hosting-for-static-sites": 100,
     "free-hosting-for-static-pages": 100,
     "free-hosting-for-static-website": 100,
+    "free-llm-api-claude-code": 100,
+    "free-llm-api-claude-plugin": 100,
     "free-llm-api-claude": 100,
     "free-llm-api-github-repo": 100,
     "free-llm-api-github": 100,
@@ -260,10 +262,6 @@
       "channels": {}
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-11-22T14:40:35+00:00",
-      "channels": {}
-    },
-    {
       "id": "free-weather-api-for-developers:published-2026-11-23T18:21:44+00:00",
       "channels": {}
     },
@@ -325,26 +323,38 @@
     },
     {
       "id": "free-llm-api-key:published-2026-11-28T15:38:25+00:00",
-      "channels": {
-        "rss": "ok (listed in feed.xml (built into the site))"
-      }
+      "channels": {}
     },
     {
       "id": "free-hosting-for-static-pages:published-2026-11-28T15:38:25+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-11-28T15:38:25+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-llm-api-claude-plugin:published-2026-11-29T15:48:51+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-11-28T15:38:25+00:00",
+      "id": "free-llm-api-claude-code:published-2026-11-29T15:48:51+00:00",
+      "channels": {
+        "rss": "ok (listed in feed.xml (built into the site))"
+      }
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-11-29T15:48:51+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     }
   ],
   "build": {
-    "pages": 139,
-    "posts": 54,
+    "pages": 143,
+    "posts": 56,
     "site_dir": "/home/runner/work/Abhishek-s-Repository-/Abhishek-s-Repository-/autopilot-blog/site"
   },
   "errors": []
