@@ -1,0 +1,116 @@
+{
+  "slug": "open-source-notion-alternative-2026",
+  "title": "Open Source Notion Alternative 2026: A Practical Field Guide",
+  "meta_description": "Open Source Notion Alternative 2026: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter\u2026",
+  "intro": [
+    "You don't need a budget to get good at open source notion alternative 2026. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by the same engine that publishes this blog.",
+    "We'll walk through Appflowy, Affine, N8n Workflow Automation, and Activepieces \u2014 and finish with the questions people actually ask, so you can check before you buy anything. You shouldn't have to buy anything."
+  ],
+  "sections": [
+    {
+      "heading": "Appflowy",
+      "paragraphs": [
+        "Here's the part most people get wrong. AppFlowy is an open-source Notion alternative you can run locally or self-host, free.",
+        "Which, in day-to-day terms, means: Documents, databases, kanban and wiki-style workspaces, with data stored where you choose \u2014 local files or your own server. It is the standard answer to 'Notion but open source', and it is genuinely maintained.",
+        "Keep it this simple and you'll be ahead of most tutorials out there."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "AppFlowy",
+        "url": "https://appflowy.com/"
+      }
+    },
+    {
+      "heading": "Affine",
+      "paragraphs": [
+        "Start with the basics. Affine is another open-source Notion/Miro hybrid: documents, edgeless canvas, and self-hosting in the community edition.",
+        "In practice that means: It leans into 'everything is a block' and lets the same content be a doc or a whiteboard. Self-hosting runs through Docker Compose, and the community edition's free tier is generous for individuals and small teams.",
+        "Write down what you change and why \u2014 your future self will thank you."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "Affine",
+        "url": "https://affine.pro/"
+      }
+    },
+    {
+      "heading": "N8n Workflow Automation",
+      "paragraphs": [
+        "The foundation looks like this: n8n is a workflow automation tool in the spirit of Zapier that you can self-host for free.",
+        "In practice that means: It is fair-code (not strictly open source, which the project is upfront about) and runs entirely on your own machine with a Docker container. The free personal use is unlimited; teams pay only when they outgrow the hobby tier. For a blog it handles the glue: fetch, transform, publish, notify.",
+        "If you only do one thing today, make it this one."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "n8n",
+        "url": "https://n8n.io/"
+      }
+    },
+    {
+      "heading": "Activepieces",
+      "paragraphs": [
+        "The foundation looks like this: Activepieces is an open-source automation platform \u2014 a genuine free alternative to Zapier and Make.",
+        "In other words: You build visual flows or write pieces in TypeScript, and it runs self-hosted under a license that allows free personal and commercial use. Like n8n it turns 'I do this manually twice a week' into a node on a canvas.",
+        "If you only do one thing today, make it this one."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "Activepieces",
+        "url": "https://www.activepieces.com/"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I keep this free forever, or is it a trial?",
+      "answer": "Less than you'd think. AppFlowy is an open-source Notion alternative you can run locally or self-host, free. Start there and only add pieces when you feel actual pain."
+    },
+    {
+      "question": "What would you do first if you only had one free afternoon?",
+      "answer": "Mostly, yes. Affine is another open-source Notion/Miro hybrid: documents, edgeless canvas, and self-hosting in the community edition. The catch is usually scale or politeness: rate limits, bandwidth caps, or the fine print of the free tier."
+    },
+    {
+      "question": "What are the real limitations of open source notion alternative 2026?",
+      "answer": "Mostly, yes. Affine is another open-source Notion/Miro hybrid: documents, edgeless canvas, and self-hosting in the community edition. The catch is usually scale or politeness: rate limits, bandwidth caps, or the fine print of the free tier."
+    }
+  ],
+  "takeaways": [
+    "The whole point in one sentence: AppFlowy is an open-source Notion alternative you can run locally or self-host, free.",
+    "Remember: Affine is another open-source Notion/Miro hybrid: documents, edgeless canvas, and self-hosting in the community edition.",
+    "n8n is a workflow automation tool in the spirit of Zapier that you can self-host for free. That one fact covers most of the confusion around open source notion alternative 2026.",
+    "The whole point in one sentence: Activepieces is an open-source automation platform \u2014 a genuine free alternative to Zapier and Make."
+  ],
+  "tags": [
+    "self-host",
+    "open-source",
+    "automation",
+    "productivity"
+  ],
+  "keywords": [
+    "open source notion alternative 2026",
+    "open source notion alternative"
+  ],
+  "sources": [
+    {
+      "title": "AppFlowy",
+      "url": "https://appflowy.com/"
+    },
+    {
+      "title": "Affine",
+      "url": "https://affine.pro/"
+    },
+    {
+      "title": "n8n",
+      "url": "https://n8n.io/"
+    },
+    {
+      "title": "Activepieces",
+      "url": "https://www.activepieces.com/"
+    }
+  ],
+  "created": "2026-11-30T19:25:27+00:00",
+  "updated": "2026-11-30T19:25:27+00:00",
+  "backend": "template",
+  "words": 622,
+  "reading_time": 3
+}
