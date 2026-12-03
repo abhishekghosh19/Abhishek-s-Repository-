@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-02T02:50:48+00:00",
+  "at": "2026-12-03T07:39:09+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
   "new_keywords": [
-    "telegram bot api github",
-    "gemini api free tier available models"
+    "free music api for developers",
+    "free llm api key for students"
   ],
   "published": [
-    "telegram-bot-api-github",
-    "gemini-api-free-tier-available-models"
+    "free-music-api-for-developers",
+    "free-llm-api-key-for-students"
   ],
   "refreshed": [
     "free-llm-api-no-credit-card"
@@ -33,12 +33,14 @@
     "free-llm-api-claude": 100,
     "free-llm-api-github-repo": 100,
     "free-llm-api-github": 100,
+    "free-llm-api-key-for-students": 89,
     "free-llm-api-key": 100,
     "free-llm-api-no-credit-card": 100,
     "free-llm-api-providers": 100,
     "free-llm-api-resources-github": 100,
     "free-llm-api-resources": 100,
     "free-llm-api-unlimited": 100,
+    "free-music-api-for-developers": 100,
     "free-seo-tools-ai": 100,
     "free-seo-tools-for-small-websites": 89,
     "free-seo-tools-for-website": 100,
@@ -302,10 +304,6 @@
       "channels": {}
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-11-26T17:00:00+00:00",
-      "channels": {}
-    },
-    {
       "id": "open-source-notion-alternative-github:published-2026-11-27T16:46:23+00:00",
       "channels": {}
     },
@@ -355,26 +353,38 @@
     },
     {
       "id": "telegram-bot-api-github:published-2026-12-02T02:51:01+00:00",
-      "channels": {
-        "rss": "ok (listed in feed.xml (built into the site))"
-      }
+      "channels": {}
     },
     {
       "id": "gemini-api-free-tier-available-models:published-2026-12-02T02:51:01+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-02T02:51:01+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-music-api-for-developers:published-2026-12-03T07:39:26+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-12-02T02:51:01+00:00",
+      "id": "free-llm-api-key-for-students:published-2026-12-03T07:39:26+00:00",
+      "channels": {
+        "rss": "ok (listed in feed.xml (built into the site))"
+      }
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-03T07:39:26+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     }
   ],
   "build": {
-    "pages": 151,
-    "posts": 60,
+    "pages": 155,
+    "posts": 62,
     "site_dir": "/home/runner/work/Abhishek-s-Repository-/Abhishek-s-Repository-/autopilot-blog/site"
   },
   "errors": []

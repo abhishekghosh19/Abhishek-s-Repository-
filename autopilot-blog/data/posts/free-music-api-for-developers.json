@@ -1,0 +1,124 @@
+{
+  "slug": "free-music-api-for-developers",
+  "title": "Free Music API for Developers: Free Tools, Real Trade-offs",
+  "meta_description": "What does Free Music API for Developers cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026",
+  "intro": [
+    "Most 'complete guides' to free music api for developers pad the word count with ads. This one is different: every recommendation below runs on a free tier, an open-source project, or both. If a recommendation ever costs money, we say so in plain words.",
+    "We'll walk through Hacker News Search API, Mastodon API, Google Search Console, and Github Actions Cron \u2014 and finish with the questions people actually ask, so you can check before you buy anything. You shouldn't have to buy anything."
+  ],
+  "sections": [
+    {
+      "heading": "Hacker News Search API",
+      "paragraphs": [
+        "Worth spending ten minutes on: Algolia runs a free, public search API over the entire Hacker News corpus.",
+        "Which, in day-to-day terms, means: Search stories, comments and users by text, author, time range or points \u2014 perfect for a 'what developers are reading' widget on a blog, and a fine read-only data source for research tools like this one.",
+        "The links in the sources section go straight to the primary docs."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "Hacker News Search by Algolia",
+        "url": "https://hn.algolia.com/api"
+      }
+    },
+    {
+      "heading": "Mastodon API",
+      "paragraphs": [
+        "First, the thing that actually matters: Mastodon's API is free and fully documented \u2014 any instance lets you register an app and post programmatically.",
+        "So what does that look like when you're actually doing it? Create an app in your instance's developer settings, exchange it for a token, and the REST API handles statuses, follows and search. Because the whole platform is open source and federated, posting to it costs nothing and can point at an instance you run yourself.",
+        "If you only do one thing today, make it this one."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "Mastodon API documentation",
+        "url": "https://docs.joinmastodon.org/api/"
+      }
+    },
+    {
+      "heading": "Google Search Console",
+      "paragraphs": [
+        "Worth spending ten minutes on: Google Search Console is free and it is the single most valuable SEO tool there is.",
+        "The upshot: Verify the site (a file or DNS record \u2014 both free), submit the sitemap, and you get the queries that actually bring people, the pages that rank, and indexing problems caught early. Nothing on a paid SEO stack replaces this data, and it costs nothing.",
+        "No signup wall, no credit card \u2014 just a README and some patience."
+      ],
+      "bullets": [
+        "Add the site property and verify with a DNS TXT record or verification file",
+        "Submit sitemap.xml under Sitemaps",
+        "Check Performance weekly \u2014 note the queries worth writing more about"
+      ],
+      "source": {
+        "title": "Google Search Console",
+        "url": "https://search.google.com/search-console"
+      }
+    },
+    {
+      "heading": "Github Actions Cron",
+      "paragraphs": [
+        "The foundation looks like this: GitHub Actions supports cron-scheduled workflows, and this repo runs its blog on exactly that \u2014 free, with no server.",
+        "Which, in day-to-day terms, means: A YAML file with a cron expression is a scheduler: the engine wakes up, researches, writes, publishes, and commits the result. Public repos get unlimited minutes, and the same workflow file gives the owner a one-click 'run now' button in the Actions tab.",
+        "If you only do one thing today, make it this one."
+      ],
+      "bullets": [
+        "Add on: schedule: - cron: '17 6 * * *' to a workflow",
+        "Checkout the repo and run the engine in the job",
+        "Commit generated content so the static host deploys it"
+      ],
+      "source": {
+        "title": "GitHub Docs \u2014 Scheduling a workflow",
+        "url": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#onschedule"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much do I need to know before trying free music api for developers?",
+      "answer": "Mostly, yes. Algolia runs a free, public search API over the entire Hacker News corpus. Keyless public endpoints can get throttled if you hammer them, so batch your requests and cache what you fetch."
+    },
+    {
+      "question": "Can I keep this free forever, or is it a trial?",
+      "answer": "The honest answer: Algolia runs a free, public search API over the entire Hacker News corpus. Free tiers are generous for personal projects, but a growing business should read the pricing page before scaling into it."
+    },
+    {
+      "question": "Is free music api for developers actually free?",
+      "answer": "Less than you'd think. Google Search Console is free and it is the single most valuable SEO tool there is. Start there and only add pieces when you feel actual pain."
+    }
+  ],
+  "takeaways": [
+    "The whole point in one sentence: Algolia runs a free, public search API over the entire Hacker News corpus.",
+    "Remember: Mastodon's API is free and fully documented \u2014 any instance lets you register an app and post programmatically.",
+    "GitHub Actions supports cron-scheduled workflows, and this repo runs its blog on exactly that \u2014 free, with no server. That one fact covers most of the confusion around free music api for developers.",
+    "Remember: Google Search Console is free and it is the single most valuable SEO tool there is."
+  ],
+  "tags": [
+    "free-api",
+    "github",
+    "data-api",
+    "seo"
+  ],
+  "keywords": [
+    "free music api for developers",
+    "free api for developers"
+  ],
+  "sources": [
+    {
+      "title": "Hacker News Search by Algolia",
+      "url": "https://hn.algolia.com/api"
+    },
+    {
+      "title": "Mastodon API documentation",
+      "url": "https://docs.joinmastodon.org/api/"
+    },
+    {
+      "title": "Google Search Console",
+      "url": "https://search.google.com/search-console"
+    },
+    {
+      "title": "GitHub Docs \u2014 Scheduling a workflow",
+      "url": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#onschedule"
+    }
+  ],
+  "created": "2026-12-03T07:39:26+00:00",
+  "updated": "2026-12-03T07:39:26+00:00",
+  "backend": "template",
+  "words": 713,
+  "reading_time": 4
+}
