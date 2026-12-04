@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-03T07:39:09+00:00",
+  "at": "2026-12-04T14:57:53+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
   "new_keywords": [
-    "free music api for developers",
-    "free llm api key for students"
+    "free sms api for developers",
+    "open source notion alternative"
   ],
   "published": [
-    "free-music-api-for-developers",
-    "free-llm-api-key-for-students"
+    "free-sms-api-for-developers",
+    "open-source-notion-alternative"
   ],
   "refreshed": [
-    "free-llm-api-no-credit-card"
+    "gemini-api-free-tier-models"
   ],
   "audits": {
     "cloudflare-pages-free-tier": 100,
@@ -45,6 +45,7 @@
     "free-seo-tools-for-small-websites": 89,
     "free-seo-tools-for-website": 100,
     "free-seo-tools-for-youtube": 100,
+    "free-sms-api-for-developers": 100,
     "free-static-file-hosting-sites": 100,
     "free-weather-api-for-commercial-use": 89,
     "free-weather-api-for-developers": 78,
@@ -63,6 +64,7 @@
     "open-source-notion-alternative-2026": 100,
     "open-source-notion-alternative-github": 89,
     "open-source-notion-alternative-reddit": 89,
+    "open-source-notion-alternative": 100,
     "python-web-scraping-beautifulsoup": 89,
     "python-web-scraping-dynamic-content": 100,
     "python-web-scraping-library": 100,
@@ -312,10 +314,6 @@
       "channels": {}
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-11-27T16:46:23+00:00",
-      "channels": {}
-    },
-    {
       "id": "free-llm-api-key:published-2026-11-28T15:38:25+00:00",
       "channels": {}
     },
@@ -365,26 +363,38 @@
     },
     {
       "id": "free-music-api-for-developers:published-2026-12-03T07:39:26+00:00",
-      "channels": {
-        "rss": "ok (listed in feed.xml (built into the site))"
-      }
+      "channels": {}
     },
     {
       "id": "free-llm-api-key-for-students:published-2026-12-03T07:39:26+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-03T07:39:26+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-sms-api-for-developers:published-2026-12-04T14:58:21+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-12-03T07:39:26+00:00",
+      "id": "open-source-notion-alternative:published-2026-12-04T14:58:21+00:00",
+      "channels": {
+        "rss": "ok (listed in feed.xml (built into the site))"
+      }
+    },
+    {
+      "id": "gemini-api-free-tier-models:updated-2026-12-04T14:58:21+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     }
   ],
   "build": {
-    "pages": 155,
-    "posts": 62,
+    "pages": 159,
+    "posts": 64,
     "site_dir": "/home/runner/work/Abhishek-s-Repository-/Abhishek-s-Repository-/autopilot-blog/site"
   },
   "errors": []

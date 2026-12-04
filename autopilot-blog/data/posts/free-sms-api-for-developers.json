@@ -1,0 +1,124 @@
+{
+  "slug": "free-sms-api-for-developers",
+  "title": "Free Sms API for Developers \u2014 What Actually Works in 2026",
+  "meta_description": "What does Free Sms API for Developers cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026",
+  "intro": [
+    "Let's be honest: the internet is full of posts that pretend free sms api for developers is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options that quietly become $20/month. That's what this post digs into.",
+    "We'll walk through Hacker News Search API, Mastodon API, Google Search Console, and Github Actions Cron \u2014 and finish with the questions people actually ask, so you can check before you buy anything. You shouldn't have to buy anything."
+  ],
+  "sections": [
+    {
+      "heading": "Hacker News Search API",
+      "paragraphs": [
+        "Here's the part most people get wrong. Algolia runs a free, public search API over the entire Hacker News corpus.",
+        "In practice that means: Search stories, comments and users by text, author, time range or points \u2014 perfect for a 'what developers are reading' widget on a blog, and a fine read-only data source for research tools like this one.",
+        "If you only do one thing today, make it this one."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "Hacker News Search by Algolia",
+        "url": "https://hn.algolia.com/api"
+      }
+    },
+    {
+      "heading": "Mastodon API",
+      "paragraphs": [
+        "Start with the basics. Mastodon's API is free and fully documented \u2014 any instance lets you register an app and post programmatically.",
+        "Which, in day-to-day terms, means: Create an app in your instance's developer settings, exchange it for a token, and the REST API handles statuses, follows and search. Because the whole platform is open source and federated, posting to it costs nothing and can point at an instance you run yourself.",
+        "Keep it this simple and you'll be ahead of most tutorials out there."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "Mastodon API documentation",
+        "url": "https://docs.joinmastodon.org/api/"
+      }
+    },
+    {
+      "heading": "Google Search Console",
+      "paragraphs": [
+        "Here's the part most people get wrong. Google Search Console is free and it is the single most valuable SEO tool there is.",
+        "The upshot: Verify the site (a file or DNS record \u2014 both free), submit the sitemap, and you get the queries that actually bring people, the pages that rank, and indexing problems caught early. Nothing on a paid SEO stack replaces this data, and it costs nothing.",
+        "No signup wall, no credit card \u2014 just a README and some patience."
+      ],
+      "bullets": [
+        "Add the site property and verify with a DNS TXT record or verification file",
+        "Submit sitemap.xml under Sitemaps",
+        "Check Performance weekly \u2014 note the queries worth writing more about"
+      ],
+      "source": {
+        "title": "Google Search Console",
+        "url": "https://search.google.com/search-console"
+      }
+    },
+    {
+      "heading": "Github Actions Cron",
+      "paragraphs": [
+        "Here's the part most people get wrong. GitHub Actions supports cron-scheduled workflows, and this repo runs its blog on exactly that \u2014 free, with no server.",
+        "Concretely: A YAML file with a cron expression is a scheduler: the engine wakes up, researches, writes, publishes, and commits the result. Public repos get unlimited minutes, and the same workflow file gives the owner a one-click 'run now' button in the Actions tab.",
+        "Keep it this simple and you'll be ahead of most tutorials out there."
+      ],
+      "bullets": [
+        "Add on: schedule: - cron: '17 6 * * *' to a workflow",
+        "Checkout the repo and run the engine in the job",
+        "Commit generated content so the static host deploys it"
+      ],
+      "source": {
+        "title": "GitHub Docs \u2014 Scheduling a workflow",
+        "url": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#onschedule"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much do I need to know before trying free sms api for developers?",
+      "answer": "Google Search Console is free and it is the single most valuable SEO tool there is. Treat that as the working assumption and re-check the docs once a quarter."
+    },
+    {
+      "question": "What would you do first if you only had one free afternoon?",
+      "answer": "GitHub Actions supports cron-scheduled workflows, and this repo runs its blog on exactly that \u2014 free, with no server. Treat that as the working assumption and re-check the docs once a quarter."
+    },
+    {
+      "question": "What are the real limitations of free sms api for developers?",
+      "answer": "Mastodon's API is free and fully documented \u2014 any instance lets you register an app and post programmatically. Treat that as the working assumption and re-check the docs once a quarter."
+    }
+  ],
+  "takeaways": [
+    "The whole point in one sentence: Algolia runs a free, public search API over the entire Hacker News corpus.",
+    "Remember: Mastodon's API is free and fully documented \u2014 any instance lets you register an app and post programmatically.",
+    "Don't forget \u2014 GitHub Actions supports cron-scheduled workflows, and this repo runs its blog on exactly that \u2014 free, with no server.",
+    "The whole point in one sentence: Google Search Console is free and it is the single most valuable SEO tool there is."
+  ],
+  "tags": [
+    "free-api",
+    "github",
+    "automation",
+    "data-api"
+  ],
+  "keywords": [
+    "free sms api for developers",
+    "free api for developers"
+  ],
+  "sources": [
+    {
+      "title": "Hacker News Search by Algolia",
+      "url": "https://hn.algolia.com/api"
+    },
+    {
+      "title": "Mastodon API documentation",
+      "url": "https://docs.joinmastodon.org/api/"
+    },
+    {
+      "title": "Google Search Console",
+      "url": "https://search.google.com/search-console"
+    },
+    {
+      "title": "GitHub Docs \u2014 Scheduling a workflow",
+      "url": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#onschedule"
+    }
+  ],
+  "created": "2026-12-04T14:58:21+00:00",
+  "updated": "2026-12-04T14:58:21+00:00",
+  "backend": "template",
+  "words": 701,
+  "reading_time": 4
+}
