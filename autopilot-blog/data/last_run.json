@@ -1,20 +1,21 @@
 {
-  "at": "2026-12-04T14:57:53+00:00",
+  "at": "2026-12-05T15:43:39+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
   "new_keywords": [
-    "free sms api for developers",
-    "open source notion alternative"
+    "cheapest static website hosting",
+    "telegram bot api status"
   ],
   "published": [
-    "free-sms-api-for-developers",
-    "open-source-notion-alternative"
+    "cheapest-static-website-hosting",
+    "telegram-bot-api-status"
   ],
   "refreshed": [
-    "gemini-api-free-tier-models"
+    "free-llm-api-no-credit-card"
   ],
   "audits": {
+    "cheapest-static-website-hosting": 89,
     "cloudflare-pages-free-tier": 100,
     "free-api-for-developers-github": 100,
     "free-api-for-developers-json": 100,
@@ -77,6 +78,7 @@
     "telegram-bot-api-key": 100,
     "telegram-bot-api-python": 100,
     "telegram-bot-api-send-message": 89,
+    "telegram-bot-api-status": 100,
     "telegram-bot-api-token": 100,
     "telegram-bot-api-url": 100
   },
@@ -375,26 +377,38 @@
     },
     {
       "id": "free-sms-api-for-developers:published-2026-12-04T14:58:21+00:00",
-      "channels": {
-        "rss": "ok (listed in feed.xml (built into the site))"
-      }
+      "channels": {}
     },
     {
       "id": "open-source-notion-alternative:published-2026-12-04T14:58:21+00:00",
+      "channels": {}
+    },
+    {
+      "id": "gemini-api-free-tier-models:updated-2026-12-04T14:58:21+00:00",
+      "channels": {}
+    },
+    {
+      "id": "cheapest-static-website-hosting:published-2026-12-05T15:53:06+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     },
     {
-      "id": "gemini-api-free-tier-models:updated-2026-12-04T14:58:21+00:00",
+      "id": "telegram-bot-api-status:published-2026-12-05T15:53:06+00:00",
+      "channels": {
+        "rss": "ok (listed in feed.xml (built into the site))"
+      }
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-05T15:53:06+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     }
   ],
   "build": {
-    "pages": 159,
-    "posts": 64,
+    "pages": 163,
+    "posts": 66,
     "site_dir": "/home/runner/work/Abhishek-s-Repository-/Abhishek-s-Repository-/autopilot-blog/site"
   },
   "errors": []

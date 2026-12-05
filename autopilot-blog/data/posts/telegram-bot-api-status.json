@@ -1,0 +1,115 @@
+{
+  "slug": "telegram-bot-api-status",
+  "title": "Telegram Bot API Status \u2014 What Actually Works in 2026",
+  "meta_description": "What does Telegram Bot API Status cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026",
+  "intro": [
+    "If you've been searching for telegram bot api status, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years ago. This one is built to stay useful, and it's maintained automatically.",
+    "We'll walk through Telegram Bot API, Bluesky At Protocol, Mastodon API, and Keep a changelog \u2014 and finish with the questions people actually ask, so you can check before you buy anything. You shouldn't have to buy anything."
+  ],
+  "sections": [
+    {
+      "heading": "Telegram Bot API",
+      "paragraphs": [
+        "Skip the fluff and start here: The Telegram Bot API is free, HTTP-based and needs nothing but a token from @BotFather.",
+        "In practice that means: Create a bot in one message, then send and receive messages, create channels, and drive webhooks entirely over plain HTTPS. It is the cheapest 'social media' channel a self-publishing site can own, and this blog posts to it when a token is configured.",
+        "For a personal project or side business, this covers you without breaking a sweat."
+      ],
+      "bullets": [
+        "Message @BotFather and /newbot to get a token",
+        "Send messages with POST /bot<token>/sendMessage",
+        "Optionally set a webhook with setWebhook for incoming events"
+      ],
+      "source": {
+        "title": "Telegram Bot API documentation",
+        "url": "https://core.telegram.org/bots/api"
+      }
+    },
+    {
+      "heading": "Bluesky At Protocol",
+      "paragraphs": [
+        "Worth spending ten minutes on: Bluesky runs on the open AT Protocol, whose public API is free \u2014 an account plus an app password is all a bot needs to post.",
+        "So what does that look like when you're actually doing it? createSession returns an access token, and app.bsky.feed.post publishes a post. No middleman, no paid 'basic tier' for your own account's posting, and the protocol is openly specified so the implementation is boring in the best way.",
+        "No signup wall, no credit card \u2014 just a README and some patience."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "Bluesky AT Protocol documentation",
+        "url": "https://docs.bsky.app/"
+      }
+    },
+    {
+      "heading": "Mastodon API",
+      "paragraphs": [
+        "The short version: Mastodon's API is free and fully documented \u2014 any instance lets you register an app and post programmatically.",
+        "In other words: Create an app in your instance's developer settings, exchange it for a token, and the REST API handles statuses, follows and search. Because the whole platform is open source and federated, posting to it costs nothing and can point at an instance you run yourself.",
+        "Keep it this simple and you'll be ahead of most tutorials out there."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "Mastodon API documentation",
+        "url": "https://docs.joinmastodon.org/api/"
+      }
+    },
+    {
+      "heading": "Keep a changelog",
+      "paragraphs": [
+        "The foundation looks like this: Write down what you changed and why, even for experiments you might throw away.",
+        "Concretely: A dated note beats a vague memory every single time \u2014 it's how an autonomous blog like this one tracks its own edits, and it's how you will know in six months why the setup is the way it is.",
+        "For a personal project or side business, this covers you without breaking a sweat."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "",
+        "url": ""
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is telegram bot api status actually free?",
+      "answer": "Mastodon's API is free and fully documented \u2014 any instance lets you register an app and post programmatically. Treat that as the working assumption and re-check the docs once a quarter."
+    },
+    {
+      "question": "Can I keep this free forever, or is it a trial?",
+      "answer": "Mastodon's API is free and fully documented \u2014 any instance lets you register an app and post programmatically. Treat that as the working assumption and re-check the docs once a quarter."
+    },
+    {
+      "question": "What would you do first if you only had one free afternoon?",
+      "answer": "Mostly, yes. Bluesky runs on the open AT Protocol, whose public API is free \u2014 an account plus an app password is all a bot needs to post. Free tiers are generous for personal projects, but a growing business should read the pricing page before scaling into it."
+    }
+  ],
+  "takeaways": [
+    "The Telegram Bot API is free, HTTP-based and needs nothing but a token from @BotFather. That one fact covers most of the confusion around telegram bot api status.",
+    "Don't forget \u2014 Bluesky runs on the open AT Protocol, whose public API is free \u2014 an account plus an app password is all a bot needs to post.",
+    "Don't forget \u2014 Mastodon's API is free and fully documented \u2014 any instance lets you register an app and post programmatically."
+  ],
+  "tags": [
+    "social-media",
+    "free-api",
+    "open-source",
+    "bots"
+  ],
+  "keywords": [
+    "telegram bot api status",
+    "telegram bot api"
+  ],
+  "sources": [
+    {
+      "title": "Telegram Bot API documentation",
+      "url": "https://core.telegram.org/bots/api"
+    },
+    {
+      "title": "Bluesky AT Protocol documentation",
+      "url": "https://docs.bsky.app/"
+    },
+    {
+      "title": "Mastodon API documentation",
+      "url": "https://docs.joinmastodon.org/api/"
+    }
+  ],
+  "created": "2026-12-05T15:53:06+00:00",
+  "updated": "2026-12-05T15:53:06+00:00",
+  "backend": "template",
+  "words": 673,
+  "reading_time": 3
+}
