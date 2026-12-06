@@ -1,0 +1,116 @@
+{
+  "slug": "open-source-word-alternatives",
+  "title": "Open Source Word Alternatives \u2014 What Actually Works in 2026",
+  "meta_description": "Open Source Word Alternatives: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written\u2026",
+  "intro": [
+    "If you've been searching for open source word alternatives, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years ago. This one is built to stay useful, and it's maintained automatically.",
+    "We'll walk through N8n Workflow Automation, Activepieces, Penpot, and Appflowy \u2014 and finish with the questions people actually ask, so you can check before you buy anything. You shouldn't have to buy anything."
+  ],
+  "sections": [
+    {
+      "heading": "N8n Workflow Automation",
+      "paragraphs": [
+        "Here's the part most people get wrong. n8n is a workflow automation tool in the spirit of Zapier that you can self-host for free.",
+        "In other words: It is fair-code (not strictly open source, which the project is upfront about) and runs entirely on your own machine with a Docker container. The free personal use is unlimited; teams pay only when they outgrow the hobby tier. For a blog it handles the glue: fetch, transform, publish, notify.",
+        "If you only do one thing today, make it this one."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "n8n",
+        "url": "https://n8n.io/"
+      }
+    },
+    {
+      "heading": "Activepieces",
+      "paragraphs": [
+        "Start with the basics. Activepieces is an open-source automation platform \u2014 a genuine free alternative to Zapier and Make.",
+        "So what does that look like when you're actually doing it? You build visual flows or write pieces in TypeScript, and it runs self-hosted under a license that allows free personal and commercial use. Like n8n it turns 'I do this manually twice a week' into a node on a canvas.",
+        "No signup wall, no credit card \u2014 just a README and some patience."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "Activepieces",
+        "url": "https://www.activepieces.com/"
+      }
+    },
+    {
+      "heading": "Penpot",
+      "paragraphs": [
+        "Here's the part most people get wrong. Penpot is the open-source Figma alternative \u2014 real design tooling, free, with self-hosting built in.",
+        "Concretely: It runs in the browser, speaks native SVG, and the community edition is free. Self-hosting means your design files never live on someone else's server, which matters less for a blog and more the moment you start designing product UI.",
+        "Keep it this simple and you'll be ahead of most tutorials out there."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "Penpot",
+        "url": "https://penpot.app/"
+      }
+    },
+    {
+      "heading": "Appflowy",
+      "paragraphs": [
+        "Worth spending ten minutes on: AppFlowy is an open-source Notion alternative you can run locally or self-host, free.",
+        "So what does that look like when you're actually doing it? Documents, databases, kanban and wiki-style workspaces, with data stored where you choose \u2014 local files or your own server. It is the standard answer to 'Notion but open source', and it is genuinely maintained.",
+        "Write down what you change and why \u2014 your future self will thank you."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "AppFlowy",
+        "url": "https://appflowy.com/"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "What would you do first if you only had one free afternoon?",
+      "answer": "n8n is a workflow automation tool in the spirit of Zapier that you can self-host for free. Treat that as the working assumption and re-check the docs once a quarter."
+    },
+    {
+      "question": "What are the real limitations of open source word alternatives?",
+      "answer": "Mostly, yes. n8n is a workflow automation tool in the spirit of Zapier that you can self-host for free. Keyless public endpoints can get throttled if you hammer them, so batch your requests and cache what you fetch."
+    },
+    {
+      "question": "Is open source word alternatives actually free?",
+      "answer": "The honest answer: n8n is a workflow automation tool in the spirit of Zapier that you can self-host for free. The catch is usually scale or politeness: rate limits, bandwidth caps, or the fine print of the free tier."
+    }
+  ],
+  "takeaways": [
+    "Don't forget \u2014 n8n is a workflow automation tool in the spirit of Zapier that you can self-host for free.",
+    "The whole point in one sentence: Activepieces is an open-source automation platform \u2014 a genuine free alternative to Zapier and Make.",
+    "Don't forget \u2014 Penpot is the open-source Figma alternative \u2014 real design tooling, free, with self-hosting built in.",
+    "AppFlowy is an open-source Notion alternative you can run locally or self-host, free. That one fact covers most of the confusion around open source word alternatives."
+  ],
+  "tags": [
+    "open-source",
+    "self-host",
+    "automation",
+    "design"
+  ],
+  "keywords": [
+    "open source word alternatives",
+    "open source alternative to zapier"
+  ],
+  "sources": [
+    {
+      "title": "n8n",
+      "url": "https://n8n.io/"
+    },
+    {
+      "title": "Activepieces",
+      "url": "https://www.activepieces.com/"
+    },
+    {
+      "title": "Penpot",
+      "url": "https://penpot.app/"
+    },
+    {
+      "title": "AppFlowy",
+      "url": "https://appflowy.com/"
+    }
+  ],
+  "created": "2026-12-06T15:45:33+00:00",
+  "updated": "2026-12-06T15:45:33+00:00",
+  "backend": "template",
+  "words": 639,
+  "reading_time": 3
+}
