@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-07T19:48:18+00:00",
+  "at": "2026-12-08T18:40:16+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
   "new_keywords": [
-    "github actions scheduled workflow",
-    "best free hosting for static website"
+    "open source notion alternative self hosted",
+    "cloudflare pages free"
   ],
   "published": [
-    "github-actions-scheduled-workflow",
-    "best-free-hosting-for-static-website"
+    "open-source-notion-alternative-self-hosted",
+    "cloudflare-pages-free"
   ],
   "refreshed": [
     "free-llm-api-no-credit-card"
@@ -18,6 +18,7 @@
     "best-free-hosting-for-static-website": 89,
     "cheapest-static-website-hosting": 89,
     "cloudflare-pages-free-tier": 100,
+    "cloudflare-pages-free": 100,
     "free-api-for-developers-github": 100,
     "free-api-for-developers-json": 100,
     "free-api-for-developers-without-key": 89,
@@ -67,6 +68,7 @@
     "open-source-notion-alternative-2026": 100,
     "open-source-notion-alternative-github": 89,
     "open-source-notion-alternative-reddit": 89,
+    "open-source-notion-alternative-self-hosted": 89,
     "open-source-notion-alternative": 100,
     "open-source-word-alternatives": 100,
     "python-web-scraping-api": 100,
@@ -344,10 +346,6 @@
       "channels": {}
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-11-30T19:25:27+00:00",
-      "channels": {}
-    },
-    {
       "id": "telegram-bot-api-github:published-2026-12-02T02:51:01+00:00",
       "channels": {}
     },
@@ -409,26 +407,38 @@
     },
     {
       "id": "github-actions-scheduled-workflow:published-2026-12-07T19:48:42+00:00",
-      "channels": {
-        "rss": "ok (listed in feed.xml (built into the site))"
-      }
+      "channels": {}
     },
     {
       "id": "best-free-hosting-for-static-website:published-2026-12-07T19:48:42+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-07T19:48:42+00:00",
+      "channels": {}
+    },
+    {
+      "id": "open-source-notion-alternative-self-hosted:published-2026-12-08T18:40:31+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-12-07T19:48:42+00:00",
+      "id": "cloudflare-pages-free:published-2026-12-08T18:40:31+00:00",
+      "channels": {
+        "rss": "ok (listed in feed.xml (built into the site))"
+      }
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-08T18:40:31+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     }
   ],
   "build": {
-    "pages": 173,
-    "posts": 70,
+    "pages": 177,
+    "posts": 72,
     "site_dir": "/home/runner/work/Abhishek-s-Repository-/Abhishek-s-Repository-/autopilot-blog/site"
   },
   "errors": []
