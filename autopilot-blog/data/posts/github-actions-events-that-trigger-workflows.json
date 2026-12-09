@@ -1,0 +1,124 @@
+{
+  "slug": "github-actions-events-that-trigger-workflows",
+  "title": "Github Actions Events That Trigger Workflows: A Practical Field Guide",
+  "meta_description": "What does Github Actions Events That Trigger Workflows cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source\u2026",
+  "intro": [
+    "Here's the premise: github actions events that trigger workflows should cost nothing to get started. Between open-source projects, free API tiers and self-hostable tools, it can. Below is the working setup we actually use, plus the gotchas we hit.",
+    "We'll walk through Github Actions Cron, Google Search Console, Github Pages, and Automate the boring parts \u2014 and finish with the questions people actually ask, so you can check before you buy anything. You shouldn't have to buy anything."
+  ],
+  "sections": [
+    {
+      "heading": "Github Actions Cron",
+      "paragraphs": [
+        "Here's the part most people get wrong. GitHub Actions supports cron-scheduled workflows, and this repo runs its blog on exactly that \u2014 free, with no server.",
+        "So what does that look like when you're actually doing it? A YAML file with a cron expression is a scheduler: the engine wakes up, researches, writes, publishes, and commits the result. Public repos get unlimited minutes, and the same workflow file gives the owner a one-click 'run now' button in the Actions tab.",
+        "Keep it this simple and you'll be ahead of most tutorials out there."
+      ],
+      "bullets": [
+        "Add on: schedule: - cron: '17 6 * * *' to a workflow",
+        "Checkout the repo and run the engine in the job",
+        "Commit generated content so the static host deploys it"
+      ],
+      "source": {
+        "title": "GitHub Docs \u2014 Scheduling a workflow",
+        "url": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#onschedule"
+      }
+    },
+    {
+      "heading": "Google Search Console",
+      "paragraphs": [
+        "Worth spending ten minutes on: Google Search Console is free and it is the single most valuable SEO tool there is.",
+        "Which, in day-to-day terms, means: Verify the site (a file or DNS record \u2014 both free), submit the sitemap, and you get the queries that actually bring people, the pages that rank, and indexing problems caught early. Nothing on a paid SEO stack replaces this data, and it costs nothing.",
+        "For a personal project or side business, this covers you without breaking a sweat."
+      ],
+      "bullets": [
+        "Add the site property and verify with a DNS TXT record or verification file",
+        "Submit sitemap.xml under Sitemaps",
+        "Check Performance weekly \u2014 note the queries worth writing more about"
+      ],
+      "source": {
+        "title": "Google Search Console",
+        "url": "https://search.google.com/search-console"
+      }
+    },
+    {
+      "heading": "Github Pages",
+      "paragraphs": [
+        "Here's the part most people get wrong. GitHub Pages is a free static-hosting service built directly into the repo that already hosts your code.",
+        "So what does that look like when you're actually doing it? Point Pages at any subdirectory of a repository and GitHub serves it over HTTPS with a built-in URL, custom domain support, and automatic deploys on every push. For a static blog the entire hosting bill is zero, with no server, no DNS glue, and no renewal dates.",
+        "For a personal project or side business, this covers you without breaking a sweat."
+      ],
+      "bullets": [
+        "Pick a directory (e.g. autopilot-blog/site/) as the site source in repo Settings \u2192 Pages",
+        "Push (or let the engine push) the built HTML and the site deploys in under a minute",
+        "Optionally map a custom domain in the same settings page"
+      ],
+      "source": {
+        "title": "GitHub Docs \u2014 About custom domains and GitHub Pages",
+        "url": "https://docs.github.com/en/pages"
+      }
+    },
+    {
+      "heading": "Automate the boring parts",
+      "paragraphs": [
+        "The foundation looks like this: Anything you do twice by hand should become a script. That's the entire discipline of free automation.",
+        "Which, in day-to-day terms, means: A cron expression, a webhook, or a scheduled workflow costs nothing to run and buys back an hour every week. Start with one small automation \u2014 a nightly backup, a feed check, a deploy on push \u2014 and add more only when the first one proves itself.",
+        "Keep it this simple and you'll be ahead of most tutorials out there."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "",
+        "url": ""
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I keep this free forever, or is it a trial?",
+      "answer": "Mostly, yes. GitHub Actions supports cron-scheduled workflows, and this repo runs its blog on exactly that \u2014 free, with no server. Free tiers are generous for personal projects, but a growing business should read the pricing page before scaling into it."
+    },
+    {
+      "question": "What are the real limitations of github actions events that trigger workflows?",
+      "answer": "Google Search Console is free and it is the single most valuable SEO tool there is. Treat that as the working assumption and re-check the docs once a quarter."
+    },
+    {
+      "question": "Is github actions events that trigger workflows actually free?",
+      "answer": "Google Search Console is free and it is the single most valuable SEO tool there is. Treat that as the working assumption and re-check the docs once a quarter."
+    }
+  ],
+  "takeaways": [
+    "Don't forget \u2014 GitHub Actions supports cron-scheduled workflows, and this repo runs its blog on exactly that \u2014 free, with no server.",
+    "The whole point in one sentence: Google Search Console is free and it is the single most valuable SEO tool there is.",
+    "Remember: GitHub Pages is a free static-hosting service built directly into the repo that already hosts your code."
+  ],
+  "tags": [
+    "github",
+    "free-api",
+    "seo",
+    "free-hosting"
+  ],
+  "keywords": [
+    "github actions events that trigger workflows",
+    "github actions scheduled workflows",
+    "github actions workflow events"
+  ],
+  "sources": [
+    {
+      "title": "GitHub Docs \u2014 Scheduling a workflow",
+      "url": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#onschedule"
+    },
+    {
+      "title": "Google Search Console",
+      "url": "https://search.google.com/search-console"
+    },
+    {
+      "title": "GitHub Docs \u2014 About custom domains and GitHub Pages",
+      "url": "https://docs.github.com/en/pages"
+    }
+  ],
+  "created": "2026-12-09T21:13:58+00:00",
+  "updated": "2026-12-09T21:13:58+00:00",
+  "backend": "template",
+  "words": 756,
+  "reading_time": 4
+}

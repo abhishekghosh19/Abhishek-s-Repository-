@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-08T18:40:16+00:00",
+  "at": "2026-12-09T21:13:44+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
   "new_keywords": [
-    "open source notion alternative self hosted",
-    "cloudflare pages free"
+    "github actions events that trigger workflows",
+    "telegram bot api server"
   ],
   "published": [
-    "open-source-notion-alternative-self-hosted",
-    "cloudflare-pages-free"
+    "github-actions-events-that-trigger-workflows",
+    "telegram-bot-api-server"
   ],
   "refreshed": [
     "free-llm-api-no-credit-card"
@@ -62,6 +62,7 @@
     "gemini-api-free-tier-models": 100,
     "gemini-api-free-tier-rate-limit": 100,
     "gemini-api-free-tier-usage-limits": 100,
+    "github-actions-events-that-trigger-workflows": 89,
     "github-actions-scheduled-workflow": 100,
     "notion-alternative-open-source-self-hosted": 89,
     "open-source-alternative": 100,
@@ -84,6 +85,7 @@
     "telegram-bot-api-key": 100,
     "telegram-bot-api-python": 100,
     "telegram-bot-api-send-message": 89,
+    "telegram-bot-api-server": 100,
     "telegram-bot-api-status": 100,
     "telegram-bot-api-token": 100,
     "telegram-bot-api-url": 100
@@ -354,10 +356,6 @@
       "channels": {}
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-12-02T02:51:01+00:00",
-      "channels": {}
-    },
-    {
       "id": "free-music-api-for-developers:published-2026-12-03T07:39:26+00:00",
       "channels": {}
     },
@@ -419,26 +417,38 @@
     },
     {
       "id": "open-source-notion-alternative-self-hosted:published-2026-12-08T18:40:31+00:00",
-      "channels": {
-        "rss": "ok (listed in feed.xml (built into the site))"
-      }
+      "channels": {}
     },
     {
       "id": "cloudflare-pages-free:published-2026-12-08T18:40:31+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-08T18:40:31+00:00",
+      "channels": {}
+    },
+    {
+      "id": "github-actions-events-that-trigger-workflows:published-2026-12-09T21:13:58+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-12-08T18:40:31+00:00",
+      "id": "telegram-bot-api-server:published-2026-12-09T21:13:58+00:00",
+      "channels": {
+        "rss": "ok (listed in feed.xml (built into the site))"
+      }
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-09T21:13:58+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     }
   ],
   "build": {
-    "pages": 177,
-    "posts": 72,
+    "pages": 181,
+    "posts": 74,
     "site_dir": "/home/runner/work/Abhishek-s-Repository-/Abhishek-s-Repository-/autopilot-blog/site"
   },
   "errors": []
