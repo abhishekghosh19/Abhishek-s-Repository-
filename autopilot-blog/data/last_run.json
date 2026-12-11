@@ -1,15 +1,13 @@
 {
-  "at": "2026-12-10T22:57:35+00:00",
+  "at": "2026-12-11T23:40:13+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
   "new_keywords": [
-    "free static html hosting",
-    "free api for developers ai"
+    "open source notion alternatives"
   ],
   "published": [
-    "free-static-html-hosting",
-    "free-api-for-developers-ai"
+    "open-source-notion-alternatives"
   ],
   "refreshed": [
     "free-llm-api-no-credit-card"
@@ -73,6 +71,7 @@
     "open-source-notion-alternative-reddit": 89,
     "open-source-notion-alternative-self-hosted": 89,
     "open-source-notion-alternative": 100,
+    "open-source-notion-alternatives": 100,
     "open-source-word-alternatives": 100,
     "python-web-scraping-api": 100,
     "python-web-scraping-beautifulsoup": 89,
@@ -386,10 +385,6 @@
       "channels": {}
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-12-05T15:53:06+00:00",
-      "channels": {}
-    },
-    {
       "id": "python-web-scraping-api:published-2026-12-06T15:45:33+00:00",
       "channels": {}
     },
@@ -439,26 +434,32 @@
     },
     {
       "id": "free-static-html-hosting:published-2026-12-10T22:58:00+00:00",
-      "channels": {
-        "rss": "ok (listed in feed.xml (built into the site))"
-      }
+      "channels": {}
     },
     {
       "id": "free-api-for-developers-ai:published-2026-12-10T22:58:00+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-10T22:58:00+00:00",
+      "channels": {}
+    },
+    {
+      "id": "open-source-notion-alternatives:published-2026-12-11T23:40:40+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-12-10T22:58:00+00:00",
+      "id": "free-llm-api-no-credit-card:updated-2026-12-11T23:40:40+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     }
   ],
   "build": {
-    "pages": 185,
-    "posts": 76,
+    "pages": 187,
+    "posts": 77,
     "site_dir": "/home/runner/work/Abhishek-s-Repository-/Abhishek-s-Repository-/autopilot-blog/site"
   },
   "errors": []
