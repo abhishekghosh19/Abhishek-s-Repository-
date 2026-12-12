@@ -1,13 +1,15 @@
 {
-  "at": "2026-12-11T23:40:13+00:00",
+  "at": "2026-12-12T22:21:40+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
   "new_keywords": [
-    "open source notion alternatives"
+    "free seo tools for website audit",
+    "free ai api for developers"
   ],
   "published": [
-    "open-source-notion-alternatives"
+    "free-seo-tools-for-website-audit",
+    "free-ai-api-for-developers"
   ],
   "refreshed": [
     "free-llm-api-no-credit-card"
@@ -17,6 +19,7 @@
     "cheapest-static-website-hosting": 89,
     "cloudflare-pages-free-tier": 100,
     "cloudflare-pages-free": 100,
+    "free-ai-api-for-developers": 100,
     "free-api-for-developers-ai": 100,
     "free-api-for-developers-github": 100,
     "free-api-for-developers-json": 100,
@@ -45,6 +48,7 @@
     "free-music-api-for-developers": 100,
     "free-seo-tools-ai": 100,
     "free-seo-tools-for-small-websites": 89,
+    "free-seo-tools-for-website-audit": 100,
     "free-seo-tools-for-website": 100,
     "free-seo-tools-for-youtube": 100,
     "free-sms-api-for-developers": 100,
@@ -393,10 +397,6 @@
       "channels": {}
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-12-06T15:45:33+00:00",
-      "channels": {}
-    },
-    {
       "id": "github-actions-scheduled-workflow:published-2026-12-07T19:48:42+00:00",
       "channels": {}
     },
@@ -446,20 +446,34 @@
     },
     {
       "id": "open-source-notion-alternatives:published-2026-12-11T23:40:40+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-11T23:40:40+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-seo-tools-for-website-audit:published-2026-12-12T22:21:56+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-12-11T23:40:40+00:00",
+      "id": "free-ai-api-for-developers:published-2026-12-12T22:21:56+00:00",
+      "channels": {
+        "rss": "ok (listed in feed.xml (built into the site))"
+      }
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-12T22:21:56+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     }
   ],
   "build": {
-    "pages": 187,
-    "posts": 77,
+    "pages": 191,
+    "posts": 79,
     "site_dir": "/home/runner/work/Abhishek-s-Repository-/Abhishek-s-Repository-/autopilot-blog/site"
   },
   "errors": []
