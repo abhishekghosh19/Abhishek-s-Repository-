@@ -1,0 +1,116 @@
+{
+  "slug": "gemini-api-free-tier-model-name",
+  "title": "The Complete Guide to Gemini API Free Tier Model Name (2026)",
+  "meta_description": "What does Gemini API Free Tier Model Name cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives\u2026",
+  "intro": [
+    "Here's the premise: gemini api free tier model name should cost nothing to get started. Between open-source projects, free API tiers and self-hostable tools, it can. Below is the working setup we actually use, plus the gotchas we hit.",
+    "We'll walk through Gemini API Free Tier, Openrouter Free Models, Choosing a Free LLM for a Blog, and Automate the boring parts \u2014 and finish with the questions people actually ask, so you can check before you buy anything. You shouldn't have to buy anything."
+  ],
+  "sections": [
+    {
+      "heading": "Gemini API Free Tier",
+      "paragraphs": [
+        "Skip the fluff and start here: Google's Gemini API has a free tier with per-minute and per-day model quotas \u2014 no credit card required.",
+        "In other words: You sign in with a Google account, create a key in AI Studio, and call the models over an OpenAI-compatible endpoint. The free tier's rate limits are more than enough for a blog that writes a few posts a day, and the paid tier is only for when you outgrow the quotas.",
+        "The links in the sources section go straight to the primary docs."
+      ],
+      "bullets": [
+        "Create a Google AI Studio API key",
+        "Point any OpenAI-compatible client at the Gemini OpenAI endpoint",
+        "Set LLM_BASE_URL, LLM_API_KEY and LLM_MODEL and this engine writes with it"
+      ],
+      "source": {
+        "title": "Google \u2014 Gemini API rate limits",
+        "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+      }
+    },
+    {
+      "heading": "Openrouter Free Models",
+      "paragraphs": [
+        "Here's the part most people get wrong. OpenRouter aggregates dozens of model providers behind one API, and a set of models carry a ':free' suffix with no credit card required.",
+        "So what does that look like when you're actually doing it? One key, one endpoint, many backends \u2014 you can switch models in a config line and keep the same code. The free models rotate, but the pattern is stable: check the model list, pick the ones marked free, done.",
+        "Write down what you change and why \u2014 your future self will thank you."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "OpenRouter \u2014 model list and pricing",
+        "url": "https://openrouter.ai/models"
+      }
+    },
+    {
+      "heading": "Choosing a Free LLM for a Blog",
+      "paragraphs": [
+        "The foundation looks like this: For an autonomous blog the right model is the one that hits the free quotas comfortably while sounding like a person.",
+        "In other words: A few posts a day uses a tiny fraction of any free tier's daily allowance. The practical recipe: pick one primary provider for reliability, keep a second as fallback in an env var, and let the engine fall back to its template writer if both fail \u2014 the blog never misses a publish date.",
+        "For a personal project or side business, this covers you without breaking a sweat."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "The Free Stack \u2014 this engine's writer module",
+        "url": "https://github.com/abhishekghosh19/Abhishek-s-Repository-/tree/main/autopilot-blog"
+      }
+    },
+    {
+      "heading": "Automate the boring parts",
+      "paragraphs": [
+        "Here's the part most people get wrong. Anything you do twice by hand should become a script. That's the entire discipline of free automation.",
+        "In other words: A cron expression, a webhook, or a scheduled workflow costs nothing to run and buys back an hour every week. Start with one small automation \u2014 a nightly backup, a feed check, a deploy on push \u2014 and add more only when the first one proves itself.",
+        "Keep it this simple and you'll be ahead of most tutorials out there."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "",
+        "url": ""
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is gemini api free tier model name actually free?",
+      "answer": "Mostly, yes. Google's Gemini API has a free tier with per-minute and per-day model quotas \u2014 no credit card required. The catch is usually scale or politeness: rate limits, bandwidth caps, or the fine print of the free tier."
+    },
+    {
+      "question": "How much do I need to know before trying gemini api free tier model name?",
+      "answer": "Mostly, yes. OpenRouter aggregates dozens of model providers behind one API, and a set of models carry a ':free' suffix with no credit card required. Keyless public endpoints can get throttled if you hammer them, so batch your requests and cache what you fetch."
+    },
+    {
+      "question": "Can I keep this free forever, or is it a trial?",
+      "answer": "Mostly, yes. OpenRouter aggregates dozens of model providers behind one API, and a set of models carry a ':free' suffix with no credit card required. The free tier is the product, not the teaser \u2014 but the paid tier exists for when you need slas, support or volume."
+    }
+  ],
+  "takeaways": [
+    "The whole point in one sentence: Google's Gemini API has a free tier with per-minute and per-day model quotas \u2014 no credit card required.",
+    "Remember: OpenRouter aggregates dozens of model providers behind one API, and a set of models carry a ':free' suffix with no credit card required.",
+    "Remember: For an autonomous blog the right model is the one that hits the free quotas comfortably while sounding like a person."
+  ],
+  "tags": [
+    "free-api",
+    "ai",
+    "llm",
+    "no-key"
+  ],
+  "keywords": [
+    "gemini api free tier model name",
+    "gemini api free tier",
+    "gemini api free tier models"
+  ],
+  "sources": [
+    {
+      "title": "Google \u2014 Gemini API rate limits",
+      "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+    },
+    {
+      "title": "OpenRouter \u2014 model list and pricing",
+      "url": "https://openrouter.ai/models"
+    },
+    {
+      "title": "The Free Stack \u2014 this engine's writer module",
+      "url": "https://github.com/abhishekghosh19/Abhishek-s-Repository-/tree/main/autopilot-blog"
+    }
+  ],
+  "created": "2026-12-16T02:26:10+00:00",
+  "updated": "2026-12-16T02:26:10+00:00",
+  "backend": "template",
+  "words": 745,
+  "reading_time": 4
+}

@@ -1,10 +1,16 @@
 {
-  "at": "2026-12-15T01:59:26+00:00",
+  "at": "2026-12-16T02:25:55+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
-  "new_keywords": [],
-  "published": [],
+  "new_keywords": [
+    "gemini api free tier model name",
+    "free web hosting for static pages"
+  ],
+  "published": [
+    "gemini-api-free-tier-model-name",
+    "free-web-hosting-for-static-pages"
+  ],
   "refreshed": [
     "free-llm-api-no-credit-card"
   ],
@@ -52,10 +58,12 @@
     "free-weather-api-for-developers": 78,
     "free-weather-api-key-without-login": 89,
     "free-weather-api-key": 89,
+    "free-web-hosting-for-static-pages": 100,
     "free-web-hosting-for-static-sites": 89,
     "gemini-api-free-tier-available-models": 89,
     "gemini-api-free-tier-image-generation": 89,
     "gemini-api-free-tier-limits": 100,
+    "gemini-api-free-tier-model-name": 100,
     "gemini-api-free-tier-models-list": 100,
     "gemini-api-free-tier-models": 100,
     "gemini-api-free-tier-rate-limit": 100,
@@ -415,10 +423,6 @@
       "channels": {}
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-12-09T21:13:58+00:00",
-      "channels": {}
-    },
-    {
       "id": "free-static-html-hosting:published-2026-12-10T22:58:00+00:00",
       "channels": {}
     },
@@ -456,14 +460,30 @@
     },
     {
       "id": "free-llm-api-no-credit-card:updated-2026-12-15T01:59:39+00:00",
+      "channels": {}
+    },
+    {
+      "id": "gemini-api-free-tier-model-name:published-2026-12-16T02:26:10+00:00",
+      "channels": {
+        "rss": "ok (listed in feed.xml (built into the site))"
+      }
+    },
+    {
+      "id": "free-web-hosting-for-static-pages:published-2026-12-16T02:26:10+00:00",
+      "channels": {
+        "rss": "ok (listed in feed.xml (built into the site))"
+      }
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-16T02:26:10+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     }
   ],
   "build": {
-    "pages": 191,
-    "posts": 79,
+    "pages": 195,
+    "posts": 81,
     "site_dir": "/home/runner/work/Abhishek-s-Repository-/Abhishek-s-Repository-/autopilot-blog/site"
   },
   "errors": []
