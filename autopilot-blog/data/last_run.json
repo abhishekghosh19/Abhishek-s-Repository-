@@ -1,10 +1,14 @@
 {
-  "at": "2026-12-16T17:20:56+00:00",
+  "at": "2026-12-17T13:19:05+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
-  "new_keywords": [],
-  "published": [],
+  "new_keywords": [
+    "free llm api github claude"
+  ],
+  "published": [
+    "free-llm-api-github-claude"
+  ],
   "refreshed": [
     "free-llm-api-no-credit-card"
   ],
@@ -30,6 +34,7 @@
     "free-llm-api-claude-code": 100,
     "free-llm-api-claude-plugin": 100,
     "free-llm-api-claude": 100,
+    "free-llm-api-github-claude": 100,
     "free-llm-api-github-repo": 100,
     "free-llm-api-github": 100,
     "free-llm-api-key-for-students": 89,
@@ -429,10 +434,6 @@
       "channels": {}
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-12-11T23:40:40+00:00",
-      "channels": {}
-    },
-    {
       "id": "free-seo-tools-for-website-audit:published-2026-12-12T22:21:56+00:00",
       "channels": {}
     },
@@ -466,14 +467,24 @@
     },
     {
       "id": "free-llm-api-no-credit-card:updated-2026-12-16T17:21:13+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-llm-api-github-claude:published-2026-12-17T13:19:23+00:00",
+      "channels": {
+        "rss": "ok (listed in feed.xml (built into the site))"
+      }
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-17T13:19:23+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     }
   ],
   "build": {
-    "pages": 195,
-    "posts": 81,
+    "pages": 197,
+    "posts": 82,
     "site_dir": "/home/runner/work/Abhishek-s-Repository-/Abhishek-s-Repository-/autopilot-blog/site"
   },
   "errors": []
