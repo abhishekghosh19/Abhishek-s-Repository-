@@ -1,10 +1,16 @@
 {
-  "at": "2026-12-18T12:55:37+00:00",
+  "at": "2026-12-19T12:23:44+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
-  "new_keywords": [],
-  "published": [],
+  "new_keywords": [
+    "free llm api github tashfeen ahmed",
+    "free llm api how to install on claude"
+  ],
+  "published": [
+    "free-llm-api-github-tashfeen-ahmed",
+    "free-llm-api-how-to-install-on-claude"
+  ],
   "refreshed": [
     "free-llm-api-no-credit-card"
   ],
@@ -32,7 +38,9 @@
     "free-llm-api-claude": 100,
     "free-llm-api-github-claude": 100,
     "free-llm-api-github-repo": 100,
+    "free-llm-api-github-tashfeen-ahmed": 89,
     "free-llm-api-github": 100,
+    "free-llm-api-how-to-install-on-claude": 89,
     "free-llm-api-key-for-students": 89,
     "free-llm-api-key": 100,
     "free-llm-api-no-credit-card": 100,
@@ -438,10 +446,6 @@
       "channels": {}
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-12-13T21:50:10+00:00",
-      "channels": {}
-    },
-    {
       "id": "free-llm-api-no-credit-card:updated-2026-12-15T01:59:39+00:00",
       "channels": {}
     },
@@ -471,14 +475,30 @@
     },
     {
       "id": "free-llm-api-no-credit-card:updated-2026-12-18T12:55:52+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-llm-api-github-tashfeen-ahmed:published-2026-12-19T12:24:01+00:00",
+      "channels": {
+        "rss": "ok (listed in feed.xml (built into the site))"
+      }
+    },
+    {
+      "id": "free-llm-api-how-to-install-on-claude:published-2026-12-19T12:24:01+00:00",
+      "channels": {
+        "rss": "ok (listed in feed.xml (built into the site))"
+      }
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-19T12:24:01+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     }
   ],
   "build": {
-    "pages": 197,
-    "posts": 82,
+    "pages": 201,
+    "posts": 84,
     "site_dir": "/home/runner/work/Abhishek-s-Repository-/Abhishek-s-Repository-/autopilot-blog/site"
   },
   "errors": []
