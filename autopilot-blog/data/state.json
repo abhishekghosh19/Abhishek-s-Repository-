@@ -1,8 +1,8 @@
 {
   "counters": {
     "posts_published": 83,
-    "posts_refreshed": 45,
-    "social_delivered": 2676,
+    "posts_refreshed": 46,
+    "social_delivered": 2773,
     "social_skipped": 0
   },
   "keywords_seen": {
@@ -160,7 +160,7 @@
     "telegram bot api url": 5.72,
     "telegram bot api webhook": 5.25
   },
-  "last_run_at": "2026-12-19T12:24:01+00:00",
+  "last_run_at": "2026-12-20T12:30:27+00:00",
   "posts": {
     "best-free-hosting-for-static-website": {
       "backend": "template",
@@ -654,7 +654,8 @@
         "open-source"
       ],
       "title": "The Complete Guide to Free SEO Tools for Website Audit (2026)",
-      "updated": "2026-12-12T22:21:56+00:00",
+      "updated": "2026-12-20T12:30:27+00:00",
+      "updated_count": 1,
       "words": 681
     },
     "free-seo-tools-for-youtube": {
@@ -1345,7 +1346,7 @@
     "free llm api github tashfeen ahmed",
     "free llm api how to install on claude"
   ],
-  "runs_total": 46,
+  "runs_total": 47,
   "social_queue": [
     {
       "created": "2026-09-27T16:55:37+00:00",
@@ -1355,19 +1356,19 @@
       "social_text": "The Complete Guide to Telegram Bot API Free (2026)\n\nThis is the kind of post The Free Stack exists to write: a practical, no-fluff guide to telegram bot api free, assembled from free tiers, open-source projects and endpoints that ask for no API key at all.\n\nWhat does Telegram Bot API Free cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026\n\n#freeapi #socialmedia #opensource\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/telegram-bot-api-free.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:24:01+00:00",
+          "at": "2026-12-20T12:30:27+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:24:01+00:00",
+          "at": "2026-12-20T12:30:27+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:24:01+00:00",
+          "at": "2026-12-20T12:30:27+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -1379,7 +1380,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:24:01+00:00",
+          "at": "2026-12-20T12:30:27+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -1395,19 +1396,19 @@
       "social_text": "Gemini API Free Tier Limits: Free Tools, Real Trade-offs\n\nHere's the premise: gemini api free tier limits should cost nothing to get started. Between open-source projects, free API tiers and self-hostable tools, it can. Below is the working setup we actually use, plus the...\n\nGemini API Free Tier Limits: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#freeapi #ai #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/gemini-api-free-tier-limits.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:24:05+00:00",
+          "at": "2026-12-20T12:30:31+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:24:05+00:00",
+          "at": "2026-12-20T12:30:31+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:24:05+00:00",
+          "at": "2026-12-20T12:30:31+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -1419,7 +1420,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:24:05+00:00",
+          "at": "2026-12-20T12:30:31+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -1435,19 +1436,19 @@
       "social_text": "How to Get Free SEO Tools for Small Websites Without Spending a Dollar\n\nThis is the kind of post The Free Stack exists to write: a practical, no-fluff guide to free seo tools for small websites, assembled from free tiers, open-source projects and endpoints that ask for no API key at all.\n\nFree SEO Tools for Small Websites: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter\u2026\n\n#seo #freeapi #github\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-seo-tools-for-small-websites.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:24:09+00:00",
+          "at": "2026-12-20T12:30:35+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:24:09+00:00",
+          "at": "2026-12-20T12:30:35+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:24:09+00:00",
+          "at": "2026-12-20T12:30:35+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -1459,7 +1460,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:24:09+00:00",
+          "at": "2026-12-20T12:30:35+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -1475,19 +1476,19 @@
       "social_text": "The Complete Guide to Free Custom Domain for Github Pages (2026)\n\nYou don't need a budget to get good at free custom domain for github pages. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked...\n\nWhat does Free Custom Domain for Github Pages cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source\u2026\n\n#freehosting #hosting #github\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-custom-domain-for-github-pages.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:24:13+00:00",
+          "at": "2026-12-20T12:30:39+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:24:13+00:00",
+          "at": "2026-12-20T12:30:39+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:24:13+00:00",
+          "at": "2026-12-20T12:30:39+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -1499,7 +1500,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:24:13+00:00",
+          "at": "2026-12-20T12:30:39+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -1515,19 +1516,19 @@
       "social_text": "Python Web Scraping Library on a $0 Budget: An Honest Walkthrough\n\nThis is the kind of post The Free Stack exists to write: a practical, no-fluff guide to python web scraping library, assembled from free tiers, open-source projects and endpoints that ask for no API key at all.\n\nPython Web Scraping Library: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#scraping #python #freeapi\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/python-web-scraping-library.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:24:17+00:00",
+          "at": "2026-12-20T12:30:43+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:24:17+00:00",
+          "at": "2026-12-20T12:30:43+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:24:17+00:00",
+          "at": "2026-12-20T12:30:43+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -1539,7 +1540,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:24:17+00:00",
+          "at": "2026-12-20T12:30:43+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -1555,19 +1556,19 @@
       "social_text": "How to Get Self Hosted RSS Feed Without Spending a Dollar\n\nLet's be honest: the internet is full of posts that pretend self hosted rss feed is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options that quietly...\n\nSelf Hosted RSS Feed: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#selfhost #rss #opensource\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/self-hosted-rss-feed.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:24:21+00:00",
+          "at": "2026-12-20T12:30:47+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:24:21+00:00",
+          "at": "2026-12-20T12:30:47+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:24:21+00:00",
+          "at": "2026-12-20T12:30:47+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -1579,7 +1580,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:24:21+00:00",
+          "at": "2026-12-20T12:30:47+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -1595,19 +1596,19 @@
       "social_text": "Free SEO Tools for Youtube: Free Tools, Real Trade-offs\n\nYou don't need a budget to get good at free seo tools for youtube. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by the...\n\nFree SEO Tools for Youtube: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#seo #freeapi #github\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-seo-tools-for-youtube.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:24:25+00:00",
+          "at": "2026-12-20T12:30:51+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:24:25+00:00",
+          "at": "2026-12-20T12:30:51+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:24:25+00:00",
+          "at": "2026-12-20T12:30:51+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -1619,7 +1620,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:24:25+00:00",
+          "at": "2026-12-20T12:30:51+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -1635,19 +1636,19 @@
       "social_text": "Free SEO Tools for Youtube: Free Tools, Real Trade-offs\n\nYou don't need a budget to get good at free seo tools for youtube. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by the...\n\nFree SEO Tools for Youtube: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#seo #freeapi #github\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-seo-tools-for-youtube.html (updated)",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:24:29+00:00",
+          "at": "2026-12-20T12:30:55+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:24:29+00:00",
+          "at": "2026-12-20T12:30:55+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:24:29+00:00",
+          "at": "2026-12-20T12:30:55+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -1659,7 +1660,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:24:29+00:00",
+          "at": "2026-12-20T12:30:55+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -1675,19 +1676,19 @@
       "social_text": "Free Google Hosting for Static Sites: A Practical Field Guide\n\nMost 'complete guides' to free google hosting for static sites pad the word count with ads. This one is different: every recommendation below runs on a free tier, an open-source project, or both. If a recommendation...\n\nFree Google Hosting for Static Sites: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter\u2026\n\n#hosting #freehosting #staticsites\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-google-hosting-for-static-sites.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:24:33+00:00",
+          "at": "2026-12-20T12:30:59+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:24:33+00:00",
+          "at": "2026-12-20T12:30:59+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:24:33+00:00",
+          "at": "2026-12-20T12:30:59+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -1699,7 +1700,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:24:33+00:00",
+          "at": "2026-12-20T12:30:59+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -1715,19 +1716,19 @@
       "social_text": "Notion Alternative Open Source Self Hosted: A Practical Field Guide\n\nIf you've been searching for notion alternative open source self hosted, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years...\n\nWhat does Notion Alternative Open Source Self Hosted cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source\u2026\n\n#opensource #selfhost #productivity\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/notion-alternative-open-source-self-hosted.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:24:37+00:00",
+          "at": "2026-12-20T12:31:03+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:24:37+00:00",
+          "at": "2026-12-20T12:31:03+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:24:37+00:00",
+          "at": "2026-12-20T12:31:03+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -1739,7 +1740,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:24:37+00:00",
+          "at": "2026-12-20T12:31:03+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -1755,19 +1756,19 @@
       "social_text": "The Complete Guide to Telegram Bot API Free (2026)\n\nThis is the kind of post The Free Stack exists to write: a practical, no-fluff guide to telegram bot api free, assembled from free tiers, open-source projects and endpoints that ask for no API key at all.\n\nWhat does Telegram Bot API Free cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026\n\n#freeapi #socialmedia #opensource\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/telegram-bot-api-free.html (updated)",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:24:41+00:00",
+          "at": "2026-12-20T12:31:07+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:24:41+00:00",
+          "at": "2026-12-20T12:31:07+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:24:41+00:00",
+          "at": "2026-12-20T12:31:07+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -1779,7 +1780,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:24:41+00:00",
+          "at": "2026-12-20T12:31:07+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -1795,19 +1796,19 @@
       "social_text": "Free SEO Tools AI \u2014 What Actually Works in 2026\n\nIf you've been searching for free seo tools ai, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years ago. This one is built to...\n\nWhat does Free SEO Tools AI cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026\n\n#seo #freeapi #github\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-seo-tools-ai.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:24:45+00:00",
+          "at": "2026-12-20T12:31:11+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:24:45+00:00",
+          "at": "2026-12-20T12:31:11+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:24:45+00:00",
+          "at": "2026-12-20T12:31:11+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -1819,7 +1820,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:24:45+00:00",
+          "at": "2026-12-20T12:31:11+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -1835,19 +1836,19 @@
       "social_text": "Free LLM API Github \u2014 What Actually Works in 2026\n\nHere's the premise: free llm api github should cost nothing to get started. Between open-source projects, free API tiers and self-hostable tools, it can. Below is the working setup we actually use, plus the gotchas...\n\nWhat does Free LLM API Github cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026\n\n#llm #ai #freeapi\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-github.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:24:49+00:00",
+          "at": "2026-12-20T12:31:15+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:24:49+00:00",
+          "at": "2026-12-20T12:31:15+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:24:49+00:00",
+          "at": "2026-12-20T12:31:15+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -1859,7 +1860,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:24:49+00:00",
+          "at": "2026-12-20T12:31:15+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -1875,19 +1876,19 @@
       "social_text": "The Complete Guide to Telegram Bot API Free (2026)\n\nYou don't need a budget to get good at telegram bot api free. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by the same...\n\nWhat does Telegram Bot API Free cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026\n\n#freeapi #socialmedia #opensource\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/telegram-bot-api-free.html (updated)",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:24:53+00:00",
+          "at": "2026-12-20T12:31:19+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:24:53+00:00",
+          "at": "2026-12-20T12:31:19+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:24:53+00:00",
+          "at": "2026-12-20T12:31:19+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -1899,7 +1900,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:24:53+00:00",
+          "at": "2026-12-20T12:31:19+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -1915,19 +1916,19 @@
       "social_text": "The Complete Guide to Telegram Bot API Key (2026)\n\nYou don't need a budget to get good at telegram bot api key. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by the same...\n\nTelegram Bot API Key: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#socialmedia #freeapi #opensource\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/telegram-bot-api-key.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:24:57+00:00",
+          "at": "2026-12-20T12:31:23+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:24:57+00:00",
+          "at": "2026-12-20T12:31:23+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:24:57+00:00",
+          "at": "2026-12-20T12:31:23+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -1939,7 +1940,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:24:57+00:00",
+          "at": "2026-12-20T12:31:23+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -1955,19 +1956,19 @@
       "social_text": "Telegram Bot API Python: Free Tools, Real Trade-offs\n\nYou don't need a budget to get good at telegram bot api python. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by the same...\n\nWhat does Telegram Bot API Python cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026\n\n#freeapi #python #dataapi\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/telegram-bot-api-python.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:25:01+00:00",
+          "at": "2026-12-20T12:31:27+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:25:01+00:00",
+          "at": "2026-12-20T12:31:27+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:25:01+00:00",
+          "at": "2026-12-20T12:31:27+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -1979,7 +1980,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:25:01+00:00",
+          "at": "2026-12-20T12:31:27+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -1995,19 +1996,19 @@
       "social_text": "Free LLM API Github Repo: A Practical Field Guide\n\nIf you've been searching for free llm api github repo, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years ago. This one is...\n\nFree LLM API Github Repo: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#llm #ai #freeapi\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-github-repo.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:25:05+00:00",
+          "at": "2026-12-20T12:31:31+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:25:05+00:00",
+          "at": "2026-12-20T12:31:31+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:25:05+00:00",
+          "at": "2026-12-20T12:31:31+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2019,7 +2020,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:25:05+00:00",
+          "at": "2026-12-20T12:31:31+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2035,19 +2036,19 @@
       "social_text": "Free LLM API Resources Github: A Practical Field Guide\n\nYou don't need a budget to get good at free llm api resources github. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by the...\n\nWhat does Free LLM API Resources Github cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#llm #ai #freeapi\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-resources-github.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:25:09+00:00",
+          "at": "2026-12-20T12:31:35+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:25:09+00:00",
+          "at": "2026-12-20T12:31:35+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:25:09+00:00",
+          "at": "2026-12-20T12:31:35+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2059,7 +2060,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:25:09+00:00",
+          "at": "2026-12-20T12:31:35+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2075,19 +2076,19 @@
       "social_text": "Free API for Developers Github \u2014 What Actually Works in 2026\n\nYou don't need a budget to get good at free api for developers github. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by...\n\nFree API for Developers Github: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written\u2026\n\n#freeapi #seo #github\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-api-for-developers-github.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:25:13+00:00",
+          "at": "2026-12-20T12:31:39+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:25:13+00:00",
+          "at": "2026-12-20T12:31:39+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:25:13+00:00",
+          "at": "2026-12-20T12:31:39+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2099,7 +2100,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:25:13+00:00",
+          "at": "2026-12-20T12:31:39+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2115,19 +2116,19 @@
       "social_text": "Free Custom Domain Email Hosting on a $0 Budget: An Honest Walkthrough\n\nLet's be honest: the internet is full of posts that pretend free custom domain email hosting is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options...\n\nWhat does Free Custom Domain Email Hosting cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives\u2026\n\n#freehosting #hosting #staticsites\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-custom-domain-email-hosting.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:25:17+00:00",
+          "at": "2026-12-20T12:31:43+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:25:17+00:00",
+          "at": "2026-12-20T12:31:43+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:25:17+00:00",
+          "at": "2026-12-20T12:31:43+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2139,7 +2140,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:25:17+00:00",
+          "at": "2026-12-20T12:31:43+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2155,19 +2156,19 @@
       "social_text": "Free LLM API Resources Github: A Practical Field Guide\n\nLet's be honest: the internet is full of posts that pretend free llm api resources github is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options that...\n\nWhat does Free LLM API Resources Github cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#llm #ai #freeapi\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-resources-github.html (updated)",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:25:21+00:00",
+          "at": "2026-12-20T12:31:47+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:25:21+00:00",
+          "at": "2026-12-20T12:31:47+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:25:21+00:00",
+          "at": "2026-12-20T12:31:47+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2179,7 +2180,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:25:21+00:00",
+          "at": "2026-12-20T12:31:47+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2195,19 +2196,19 @@
       "social_text": "The Complete Guide to Free LLM API Resources (2026)\n\nThis is the kind of post The Free Stack exists to write: a practical, no-fluff guide to free llm api resources, assembled from free tiers, open-source projects and endpoints that ask for no API key at all.\n\nFree LLM API Resources: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#freeapi #llm #ai\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-resources.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:25:25+00:00",
+          "at": "2026-12-20T12:31:51+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:25:25+00:00",
+          "at": "2026-12-20T12:31:51+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:25:25+00:00",
+          "at": "2026-12-20T12:31:51+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2219,7 +2220,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:25:25+00:00",
+          "at": "2026-12-20T12:31:51+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2235,19 +2236,19 @@
       "social_text": "Telegram Bot API Token: Free Tools, Real Trade-offs\n\nMost 'complete guides' to telegram bot api token pad the word count with ads. This one is different: every recommendation below runs on a free tier, an open-source project, or both. If a recommendation ever costs...\n\nWhat does Telegram Bot API Token cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026\n\n#freeapi #socialmedia #opensource\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/telegram-bot-api-token.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:25:29+00:00",
+          "at": "2026-12-20T12:31:55+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:25:29+00:00",
+          "at": "2026-12-20T12:31:55+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:25:29+00:00",
+          "at": "2026-12-20T12:31:55+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2259,7 +2260,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:25:29+00:00",
+          "at": "2026-12-20T12:31:55+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2275,19 +2276,19 @@
       "social_text": "Free SEO Tools for Website \u2014 What Actually Works in 2026\n\nLet's be honest: the internet is full of posts that pretend free seo tools for website is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options that...\n\nFree SEO Tools for Website: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#seo #freeapi #opensource\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-seo-tools-for-website.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:25:33+00:00",
+          "at": "2026-12-20T12:31:59+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:25:33+00:00",
+          "at": "2026-12-20T12:31:59+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:25:33+00:00",
+          "at": "2026-12-20T12:31:59+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2299,7 +2300,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:25:33+00:00",
+          "at": "2026-12-20T12:31:59+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2315,19 +2316,19 @@
       "social_text": "Free Custom Domain Website \u2014 What Actually Works in 2026\n\nHere's the premise: free custom domain website should cost nothing to get started. Between open-source projects, free API tiers and self-hostable tools, it can. Below is the working setup we actually use, plus the...\n\nFree Custom Domain Website: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#domains #freehosting #github\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-custom-domain-website.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:25:37+00:00",
+          "at": "2026-12-20T12:32:03+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:25:37+00:00",
+          "at": "2026-12-20T12:32:03+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:25:37+00:00",
+          "at": "2026-12-20T12:32:03+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2339,7 +2340,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:25:37+00:00",
+          "at": "2026-12-20T12:32:03+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2355,19 +2356,19 @@
       "social_text": "The Complete Guide to Gemini API Free Tier Models (2026)\n\nYou don't need a budget to get good at gemini api free tier models. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by the...\n\nWhat does Gemini API Free Tier Models cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#ai #freeapi #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/gemini-api-free-tier-models.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:25:41+00:00",
+          "at": "2026-12-20T12:32:07+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:25:41+00:00",
+          "at": "2026-12-20T12:32:07+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:25:41+00:00",
+          "at": "2026-12-20T12:32:07+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2379,7 +2380,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:25:41+00:00",
+          "at": "2026-12-20T12:32:07+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2395,19 +2396,19 @@
       "social_text": "The Complete Guide to Gemini API Free Tier Usage Limits (2026)\n\nYou don't need a budget to get good at gemini api free tier usage limits. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by...\n\nGemini API Free Tier Usage Limits: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter\u2026\n\n#freeapi #llm #ai\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/gemini-api-free-tier-usage-limits.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:25:45+00:00",
+          "at": "2026-12-20T12:32:11+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:25:45+00:00",
+          "at": "2026-12-20T12:32:11+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:25:45+00:00",
+          "at": "2026-12-20T12:32:11+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2419,7 +2420,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:25:45+00:00",
+          "at": "2026-12-20T12:32:11+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2435,19 +2436,19 @@
       "social_text": "Open Source Notion Alternative Reddit on a $0 Budget: An Honest Walkthrough\n\nLet's be honest: the internet is full of posts that pretend open source notion alternative reddit is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free...\n\nOpen Source Notion Alternative Reddit: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter\u2026\n\n#selfhost #opensource #automation\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/open-source-notion-alternative-reddit.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:25:49+00:00",
+          "at": "2026-12-20T12:32:15+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:25:49+00:00",
+          "at": "2026-12-20T12:32:15+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:25:49+00:00",
+          "at": "2026-12-20T12:32:15+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2459,7 +2460,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:25:49+00:00",
+          "at": "2026-12-20T12:32:15+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2475,19 +2476,19 @@
       "social_text": "Free LLM API Providers: Free Tools, Real Trade-offs\n\nThis is the kind of post The Free Stack exists to write: a practical, no-fluff guide to free llm api providers, assembled from free tiers, open-source projects and endpoints that ask for no API key at all.\n\nWhat does Free LLM API Providers cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026\n\n#freeapi #ai #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-providers.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:25:53+00:00",
+          "at": "2026-12-20T12:32:19+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:25:53+00:00",
+          "at": "2026-12-20T12:32:19+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:25:53+00:00",
+          "at": "2026-12-20T12:32:19+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2499,7 +2500,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:25:53+00:00",
+          "at": "2026-12-20T12:32:19+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2515,19 +2516,19 @@
       "social_text": "Telegram Bot API Python: Free Tools, Real Trade-offs\n\nLet's be honest: the internet is full of posts that pretend telegram bot api python is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options that quietly...\n\nWhat does Telegram Bot API Python cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026\n\n#freeapi #python #dataapi\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/telegram-bot-api-python.html (updated)",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:25:57+00:00",
+          "at": "2026-12-20T12:32:23+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:25:57+00:00",
+          "at": "2026-12-20T12:32:23+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:25:57+00:00",
+          "at": "2026-12-20T12:32:23+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2539,7 +2540,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:25:57+00:00",
+          "at": "2026-12-20T12:32:23+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2555,19 +2556,19 @@
       "social_text": "How to Get Telegram Bot API Documentation Without Spending a Dollar\n\nMost 'complete guides' to telegram bot api documentation pad the word count with ads. This one is different: every recommendation below runs on a free tier, an open-source project, or both. If a recommendation ever...\n\nTelegram Bot API Documentation: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written\u2026\n\n#socialmedia #freeapi #opensource\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/telegram-bot-api-documentation.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:26:01+00:00",
+          "at": "2026-12-20T12:32:27+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:26:01+00:00",
+          "at": "2026-12-20T12:32:27+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:26:01+00:00",
+          "at": "2026-12-20T12:32:27+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2579,7 +2580,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:26:01+00:00",
+          "at": "2026-12-20T12:32:27+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2595,19 +2596,19 @@
       "social_text": "How to Get Gemini API Free Tier Image Generation Without Spending a Dollar\n\nIf you've been searching for gemini api free tier image generation, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years ago....\n\nWhat does Gemini API Free Tier Image Generation cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source\u2026\n\n#freeapi #llm #ai\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/gemini-api-free-tier-image-generation.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:26:05+00:00",
+          "at": "2026-12-20T12:32:31+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:26:05+00:00",
+          "at": "2026-12-20T12:32:31+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:26:05+00:00",
+          "at": "2026-12-20T12:32:31+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2619,7 +2620,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:26:05+00:00",
+          "at": "2026-12-20T12:32:31+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2635,19 +2636,19 @@
       "social_text": "Free Custom Domain Hosting: Free Tools, Real Trade-offs\n\nIf you've been searching for free custom domain hosting, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years ago. This one is...\n\nFree Custom Domain Hosting: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#freehosting #staticsites #hosting\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-custom-domain-hosting.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:26:09+00:00",
+          "at": "2026-12-20T12:32:35+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:26:09+00:00",
+          "at": "2026-12-20T12:32:35+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:26:09+00:00",
+          "at": "2026-12-20T12:32:35+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2659,7 +2660,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:26:09+00:00",
+          "at": "2026-12-20T12:32:35+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2675,19 +2676,19 @@
       "social_text": "Telegram Bot API Getupdates: Free Tools, Real Trade-offs\n\nThis is the kind of post The Free Stack exists to write: a practical, no-fluff guide to telegram bot api getupdates, assembled from free tiers, open-source projects and endpoints that ask for no API key at all.\n\nWhat does Telegram Bot API Getupdates cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#freeapi #socialmedia #opensource\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/telegram-bot-api-getupdates.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:26:13+00:00",
+          "at": "2026-12-20T12:32:39+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:26:13+00:00",
+          "at": "2026-12-20T12:32:39+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:26:13+00:00",
+          "at": "2026-12-20T12:32:39+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2699,7 +2700,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:26:13+00:00",
+          "at": "2026-12-20T12:32:39+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2715,19 +2716,19 @@
       "social_text": "Free Custom Domain Website \u2014 What Actually Works in 2026\n\nLet's be honest: the internet is full of posts that pretend free custom domain website is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options that...\n\nFree Custom Domain Website: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#domains #freehosting #github\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-custom-domain-website.html (updated)",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:26:17+00:00",
+          "at": "2026-12-20T12:32:43+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:26:17+00:00",
+          "at": "2026-12-20T12:32:43+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:26:17+00:00",
+          "at": "2026-12-20T12:32:43+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2739,7 +2740,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:26:17+00:00",
+          "at": "2026-12-20T12:32:43+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2755,19 +2756,19 @@
       "social_text": "Free LLM API Claude \u2014 What Actually Works in 2026\n\nHere's the premise: free llm api claude should cost nothing to get started. Between open-source projects, free API tiers and self-hostable tools, it can. Below is the working setup we actually use, plus the gotchas...\n\nFree LLM API Claude: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#freeapi #ai #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-claude.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:26:21+00:00",
+          "at": "2026-12-20T12:32:47+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:26:21+00:00",
+          "at": "2026-12-20T12:32:47+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:26:21+00:00",
+          "at": "2026-12-20T12:32:47+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2779,7 +2780,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:26:21+00:00",
+          "at": "2026-12-20T12:32:47+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2795,19 +2796,19 @@
       "social_text": "How to Get Telegram Bot API Send Message Without Spending a Dollar\n\nHere's the premise: telegram bot api send message should cost nothing to get started. Between open-source projects, free API tiers and self-hostable tools, it can. Below is the working setup we actually use, plus the...\n\nWhat does Telegram Bot API Send Message cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#socialmedia #freeapi #opensource\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/telegram-bot-api-send-message.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:26:25+00:00",
+          "at": "2026-12-20T12:32:51+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:26:25+00:00",
+          "at": "2026-12-20T12:32:51+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:26:25+00:00",
+          "at": "2026-12-20T12:32:51+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2819,7 +2820,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:26:25+00:00",
+          "at": "2026-12-20T12:32:51+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2835,19 +2836,19 @@
       "social_text": "The Complete Guide to Gemini API Free Tier Rate Limit (2026)\n\nYou don't need a budget to get good at gemini api free tier rate limit. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by...\n\nWhat does Gemini API Free Tier Rate Limit cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives\u2026\n\n#freeapi #nokey #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/gemini-api-free-tier-rate-limit.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:26:29+00:00",
+          "at": "2026-12-20T12:32:55+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:26:29+00:00",
+          "at": "2026-12-20T12:32:55+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:26:29+00:00",
+          "at": "2026-12-20T12:32:55+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2859,7 +2860,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:26:29+00:00",
+          "at": "2026-12-20T12:32:55+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2875,19 +2876,19 @@
       "social_text": "Python Web Scraping Dynamic Content: Free Tools, Real Trade-offs\n\nYou don't need a budget to get good at python web scraping dynamic content. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked...\n\nPython Web Scraping Dynamic Content: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter\u2026\n\n#scraping #python #freeapi\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/python-web-scraping-dynamic-content.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:26:33+00:00",
+          "at": "2026-12-20T12:32:59+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:26:33+00:00",
+          "at": "2026-12-20T12:32:59+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:26:33+00:00",
+          "at": "2026-12-20T12:32:59+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2899,7 +2900,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:26:33+00:00",
+          "at": "2026-12-20T12:32:59+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2915,19 +2916,19 @@
       "social_text": "Telegram Bot API Url: A Practical Field Guide\n\nYou don't need a budget to get good at telegram bot api url. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by the same...\n\nWhat does Telegram Bot API Url cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026\n\n#socialmedia #freeapi #opensource\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/telegram-bot-api-url.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:26:37+00:00",
+          "at": "2026-12-20T12:33:03+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:26:37+00:00",
+          "at": "2026-12-20T12:33:03+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:26:37+00:00",
+          "at": "2026-12-20T12:33:03+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2939,7 +2940,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:26:37+00:00",
+          "at": "2026-12-20T12:33:03+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2955,19 +2956,19 @@
       "social_text": "Free Weather API Key: Free Tools, Real Trade-offs\n\nLet's be honest: the internet is full of posts that pretend free weather api key is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options that quietly...\n\nWhat does Free Weather API Key cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026\n\n#weather #dataapi #nokey\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-weather-api-key.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:26:41+00:00",
+          "at": "2026-12-20T12:33:07+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:26:41+00:00",
+          "at": "2026-12-20T12:33:07+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:26:41+00:00",
+          "at": "2026-12-20T12:33:07+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -2979,7 +2980,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:26:41+00:00",
+          "at": "2026-12-20T12:33:07+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -2995,19 +2996,19 @@
       "social_text": "The Complete Guide to Free LLM API Unlimited (2026)\n\nHere's the premise: free llm api unlimited should cost nothing to get started. Between open-source projects, free API tiers and self-hostable tools, it can. Below is the working setup we actually use, plus the...\n\nWhat does Free LLM API Unlimited cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026\n\n#ai #llm #freeapi\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-unlimited.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:26:45+00:00",
+          "at": "2026-12-20T12:33:11+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:26:45+00:00",
+          "at": "2026-12-20T12:33:11+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:26:45+00:00",
+          "at": "2026-12-20T12:33:11+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3019,7 +3020,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:26:45+00:00",
+          "at": "2026-12-20T12:33:11+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3035,19 +3036,19 @@
       "social_text": "Free Custom Domain Email \u2014 What Actually Works in 2026\n\nYou don't need a budget to get good at free custom domain email. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by the same...\n\nWhat does Free Custom Domain Email cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#domains #freehosting #github\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-custom-domain-email.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:26:49+00:00",
+          "at": "2026-12-20T12:33:15+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:26:49+00:00",
+          "at": "2026-12-20T12:33:15+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:26:49+00:00",
+          "at": "2026-12-20T12:33:15+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3059,7 +3060,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:26:49+00:00",
+          "at": "2026-12-20T12:33:15+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3075,19 +3076,19 @@
       "social_text": "Cloudflare Pages Free Tier \u2014 What Actually Works in 2026\n\nIf you've been searching for cloudflare pages free tier, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years ago. This one is...\n\nCloudflare Pages Free Tier: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#freehosting #hosting #github\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/cloudflare-pages-free-tier.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:26:53+00:00",
+          "at": "2026-12-20T12:33:19+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:26:53+00:00",
+          "at": "2026-12-20T12:33:19+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:26:53+00:00",
+          "at": "2026-12-20T12:33:19+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3099,7 +3100,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:26:53+00:00",
+          "at": "2026-12-20T12:33:19+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3115,19 +3116,19 @@
       "social_text": "Free Weather API Key Without Login: A Practical Field Guide\n\nLet's be honest: the internet is full of posts that pretend free weather api key without login is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options...\n\nWhat does Free Weather API Key Without Login cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives\u2026\n\n#dataapi #nokey #weather\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-weather-api-key-without-login.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:26:57+00:00",
+          "at": "2026-12-20T12:33:23+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:26:57+00:00",
+          "at": "2026-12-20T12:33:23+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:26:57+00:00",
+          "at": "2026-12-20T12:33:23+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3139,7 +3140,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:26:57+00:00",
+          "at": "2026-12-20T12:33:23+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3155,19 +3156,19 @@
       "social_text": "Free API for Developers Without Key on a $0 Budget: An Honest Walkthrough\n\nLet's be honest: the internet is full of posts that pretend free api for developers without key is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options...\n\nFree API for Developers Without Key: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter\u2026\n\n#freeapi #github #automation\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-api-for-developers-without-key.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:27:01+00:00",
+          "at": "2026-12-20T12:33:27+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:27:01+00:00",
+          "at": "2026-12-20T12:33:27+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:27:01+00:00",
+          "at": "2026-12-20T12:33:27+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3179,7 +3180,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:27:01+00:00",
+          "at": "2026-12-20T12:33:27+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3195,19 +3196,19 @@
       "social_text": "Free API for Developers JSON \u2014 What Actually Works in 2026\n\nIf you've been searching for free api for developers json, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years ago. This one is...\n\nFree API for Developers JSON: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#dataapi #nokey #freeapi\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-api-for-developers-json.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:27:05+00:00",
+          "at": "2026-12-20T12:33:31+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:27:05+00:00",
+          "at": "2026-12-20T12:33:31+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:27:05+00:00",
+          "at": "2026-12-20T12:33:31+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3219,7 +3220,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:27:05+00:00",
+          "at": "2026-12-20T12:33:31+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3235,19 +3236,19 @@
       "social_text": "How to Get Free Weather API for Developers Without Spending a Dollar\n\nHere's the premise: free weather api for developers should cost nothing to get started. Between open-source projects, free API tiers and self-hostable tools, it can. Below is the working setup we actually use, plus...\n\nFree Weather API for Developers: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written\u2026\n\n#freeapi #nokey #weather\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-weather-api-for-developers.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:27:09+00:00",
+          "at": "2026-12-20T12:33:35+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:27:09+00:00",
+          "at": "2026-12-20T12:33:35+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:27:09+00:00",
+          "at": "2026-12-20T12:33:35+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3259,7 +3260,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:27:09+00:00",
+          "at": "2026-12-20T12:33:35+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3275,19 +3276,19 @@
       "social_text": "Free Custom Domain Email Address: Free Tools, Real Trade-offs\n\nYou don't need a budget to get good at free custom domain email address. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by...\n\nWhat does Free Custom Domain Email Address cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives\u2026\n\n#domains #github #freehosting\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-custom-domain-email-address.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:27:13+00:00",
+          "at": "2026-12-20T12:33:39+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:27:13+00:00",
+          "at": "2026-12-20T12:33:39+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:27:13+00:00",
+          "at": "2026-12-20T12:33:39+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3299,7 +3300,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:27:13+00:00",
+          "at": "2026-12-20T12:33:39+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3315,19 +3316,19 @@
       "social_text": "Free Weather API for Commercial Use: Free Tools, Real Trade-offs\n\nIf you've been searching for free weather api for commercial use, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years ago. This...\n\nWhat does Free Weather API for Commercial Use cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source\u2026\n\n#weather #nokey #freeapi\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-weather-api-for-commercial-use.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:27:17+00:00",
+          "at": "2026-12-20T12:33:43+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:27:17+00:00",
+          "at": "2026-12-20T12:33:43+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:27:17+00:00",
+          "at": "2026-12-20T12:33:43+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3339,7 +3340,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:27:17+00:00",
+          "at": "2026-12-20T12:33:43+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3355,19 +3356,19 @@
       "social_text": "Python Web Scraping Beautifulsoup on a $0 Budget: An Honest Walkthrough\n\nHere's the premise: python web scraping beautifulsoup should cost nothing to get started. Between open-source projects, free API tiers and self-hostable tools, it can. Below is the working setup we actually use, plus...\n\nPython Web Scraping Beautifulsoup: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter\u2026\n\n#scraping #python #freeapi\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/python-web-scraping-beautifulsoup.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:27:21+00:00",
+          "at": "2026-12-20T12:33:47+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:27:21+00:00",
+          "at": "2026-12-20T12:33:47+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:27:21+00:00",
+          "at": "2026-12-20T12:33:47+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3379,7 +3380,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:27:21+00:00",
+          "at": "2026-12-20T12:33:47+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3395,19 +3396,19 @@
       "social_text": "The Complete Guide to Python Web Scraping Tutorial (2026)\n\nThis is the kind of post The Free Stack exists to write: a practical, no-fluff guide to python web scraping tutorial, assembled from free tiers, open-source projects and endpoints that ask for no API key at all.\n\nWhat does Python Web Scraping Tutorial cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#scraping #freeapi #python\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/python-web-scraping-tutorial.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:27:25+00:00",
+          "at": "2026-12-20T12:33:51+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:27:25+00:00",
+          "at": "2026-12-20T12:33:51+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:27:25+00:00",
+          "at": "2026-12-20T12:33:51+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3419,7 +3420,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:27:25+00:00",
+          "at": "2026-12-20T12:33:51+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3435,19 +3436,19 @@
       "social_text": "Free Static File Hosting Sites \u2014 What Actually Works in 2026\n\nThis is the kind of post The Free Stack exists to write: a practical, no-fluff guide to free static file hosting sites, assembled from free tiers, open-source projects and endpoints that ask for no API key at all.\n\nWhat does Free Static File Hosting Sites cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#freehosting #hosting #staticsites\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-static-file-hosting-sites.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:27:29+00:00",
+          "at": "2026-12-20T12:33:55+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:27:29+00:00",
+          "at": "2026-12-20T12:33:55+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:27:29+00:00",
+          "at": "2026-12-20T12:33:55+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3459,7 +3460,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:27:29+00:00",
+          "at": "2026-12-20T12:33:55+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3475,19 +3476,19 @@
       "social_text": "Free API for Developers Without Key on a $0 Budget: An Honest Walkthrough\n\nLet's be honest: the internet is full of posts that pretend free api for developers without key is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options...\n\nFree API for Developers Without Key: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter\u2026\n\n#freeapi #github #automation\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-api-for-developers-without-key.html (updated)",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:27:33+00:00",
+          "at": "2026-12-20T12:33:59+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:27:33+00:00",
+          "at": "2026-12-20T12:33:59+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:27:33+00:00",
+          "at": "2026-12-20T12:33:59+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3499,7 +3500,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:27:33+00:00",
+          "at": "2026-12-20T12:33:59+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3515,19 +3516,19 @@
       "social_text": "The Complete Guide to Free Hosting for Static Website (2026)\n\nLet's be honest: the internet is full of posts that pretend free hosting for static website is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options that...\n\nWhat does Free Hosting for Static Website cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives\u2026\n\n#staticsites #hosting #freehosting\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-hosting-for-static-website.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:27:37+00:00",
+          "at": "2026-12-20T12:34:03+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:27:37+00:00",
+          "at": "2026-12-20T12:34:03+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:27:37+00:00",
+          "at": "2026-12-20T12:34:03+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3539,7 +3540,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:27:37+00:00",
+          "at": "2026-12-20T12:34:03+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3555,19 +3556,19 @@
       "social_text": "Gemini API Free Tier Models List: A Practical Field Guide\n\nThis is the kind of post The Free Stack exists to write: a practical, no-fluff guide to gemini api free tier models list, assembled from free tiers, open-source projects and endpoints that ask for no API key at all.\n\nGemini API Free Tier Models List: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written\u2026\n\n#freeapi #llm #ai\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/gemini-api-free-tier-models-list.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:27:41+00:00",
+          "at": "2026-12-20T12:34:07+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:27:41+00:00",
+          "at": "2026-12-20T12:34:07+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:27:41+00:00",
+          "at": "2026-12-20T12:34:07+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3579,7 +3580,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:27:41+00:00",
+          "at": "2026-12-20T12:34:07+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3595,19 +3596,19 @@
       "social_text": "How to Get Open Source Notion Alternative Github Without Spending a Dollar\n\nHere's the premise: open source notion alternative github should cost nothing to get started. Between open-source projects, free API tiers and self-hostable tools, it can. Below is the working setup we actually use,...\n\nOpen Source Notion Alternative Github: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter\u2026\n\n#opensource #selfhost #productivity\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/open-source-notion-alternative-github.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:27:45+00:00",
+          "at": "2026-12-20T12:34:11+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:27:45+00:00",
+          "at": "2026-12-20T12:34:11+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:27:45+00:00",
+          "at": "2026-12-20T12:34:11+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3619,7 +3620,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:27:45+00:00",
+          "at": "2026-12-20T12:34:11+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3635,19 +3636,19 @@
       "social_text": "The Complete Guide to Open Source Alternative (2026)\n\nLet's be honest: the internet is full of posts that pretend open source alternative is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options that quietly...\n\nOpen Source Alternative: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#selfhost #opensource #automation\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/open-source-alternative.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:27:49+00:00",
+          "at": "2026-12-20T12:34:15+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:27:49+00:00",
+          "at": "2026-12-20T12:34:15+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:27:49+00:00",
+          "at": "2026-12-20T12:34:15+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3659,7 +3660,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:27:49+00:00",
+          "at": "2026-12-20T12:34:15+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3675,19 +3676,19 @@
       "social_text": "Free LLM API Key on a $0 Budget: An Honest Walkthrough\n\nMost 'complete guides' to free llm api key pad the word count with ads. This one is different: every recommendation below runs on a free tier, an open-source project, or both. If a recommendation ever costs money, we...\n\nWhat does Free LLM API Key cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026\n\n#ai #llm #freeapi\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-key.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:27:53+00:00",
+          "at": "2026-12-20T12:34:19+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:27:53+00:00",
+          "at": "2026-12-20T12:34:19+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:27:53+00:00",
+          "at": "2026-12-20T12:34:19+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3699,7 +3700,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:27:53+00:00",
+          "at": "2026-12-20T12:34:19+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3715,19 +3716,19 @@
       "social_text": "Free Hosting for Static Pages \u2014 What Actually Works in 2026\n\nLet's be honest: the internet is full of posts that pretend free hosting for static pages is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options that...\n\nFree Hosting for Static Pages: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written\u2026\n\n#hosting #freehosting #staticsites\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-hosting-for-static-pages.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:27:57+00:00",
+          "at": "2026-12-20T12:34:23+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:27:57+00:00",
+          "at": "2026-12-20T12:34:23+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:27:57+00:00",
+          "at": "2026-12-20T12:34:23+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3739,7 +3740,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:27:57+00:00",
+          "at": "2026-12-20T12:34:23+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3755,19 +3756,19 @@
       "social_text": "Free LLM API Claude Plugin: Free Tools, Real Trade-offs\n\nYou don't need a budget to get good at free llm api claude plugin. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by the...\n\nFree LLM API Claude Plugin: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#ai #freeapi #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-claude-plugin.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:28:01+00:00",
+          "at": "2026-12-20T12:34:27+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:28:01+00:00",
+          "at": "2026-12-20T12:34:27+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:28:01+00:00",
+          "at": "2026-12-20T12:34:27+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3779,7 +3780,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:28:01+00:00",
+          "at": "2026-12-20T12:34:27+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3795,19 +3796,19 @@
       "social_text": "Free LLM API Claude Code on a $0 Budget: An Honest Walkthrough\n\nYou don't need a budget to get good at free llm api claude code. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by the same...\n\nFree LLM API Claude Code: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#ai #freeapi #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-claude-code.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:28:05+00:00",
+          "at": "2026-12-20T12:34:31+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:28:05+00:00",
+          "at": "2026-12-20T12:34:31+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:28:05+00:00",
+          "at": "2026-12-20T12:34:31+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3819,7 +3820,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:28:05+00:00",
+          "at": "2026-12-20T12:34:31+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3835,19 +3836,19 @@
       "social_text": "How to Get Free Web Hosting for Static Sites Without Spending a Dollar\n\nThis is the kind of post The Free Stack exists to write: a practical, no-fluff guide to free web hosting for static sites, assembled from free tiers, open-source projects and endpoints that ask for no API key at all.\n\nWhat does Free Web Hosting for Static Sites cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives\u2026\n\n#staticsites #freehosting #hosting\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-web-hosting-for-static-sites.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:28:09+00:00",
+          "at": "2026-12-20T12:34:35+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:28:09+00:00",
+          "at": "2026-12-20T12:34:35+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:28:09+00:00",
+          "at": "2026-12-20T12:34:35+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3859,7 +3860,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:28:09+00:00",
+          "at": "2026-12-20T12:34:35+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3875,19 +3876,19 @@
       "social_text": "Open Source Notion Alternative 2026: A Practical Field Guide\n\nYou don't need a budget to get good at open source notion alternative 2026. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked...\n\nOpen Source Notion Alternative 2026: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter\u2026\n\n#selfhost #opensource #automation\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/open-source-notion-alternative-2026.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:28:13+00:00",
+          "at": "2026-12-20T12:34:39+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:28:13+00:00",
+          "at": "2026-12-20T12:34:39+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:28:13+00:00",
+          "at": "2026-12-20T12:34:39+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3899,7 +3900,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:28:13+00:00",
+          "at": "2026-12-20T12:34:39+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3915,19 +3916,19 @@
       "social_text": "The Complete Guide to Telegram Bot API Github (2026)\n\nThis is the kind of post The Free Stack exists to write: a practical, no-fluff guide to telegram bot api github, assembled from free tiers, open-source projects and endpoints that ask for no API key at all.\n\nTelegram Bot API Github: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#freeapi #github #automation\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/telegram-bot-api-github.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:28:17+00:00",
+          "at": "2026-12-20T12:34:43+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:28:17+00:00",
+          "at": "2026-12-20T12:34:43+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:28:17+00:00",
+          "at": "2026-12-20T12:34:43+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3939,7 +3940,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:28:17+00:00",
+          "at": "2026-12-20T12:34:43+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3955,19 +3956,19 @@
       "social_text": "Gemini API Free Tier Available Models: Free Tools, Real Trade-offs\n\nIf you've been searching for gemini api free tier available models, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years ago....\n\nGemini API Free Tier Available Models: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter\u2026\n\n#freeapi #ai #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/gemini-api-free-tier-available-models.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:28:21+00:00",
+          "at": "2026-12-20T12:34:47+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:28:21+00:00",
+          "at": "2026-12-20T12:34:47+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:28:21+00:00",
+          "at": "2026-12-20T12:34:47+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -3979,7 +3980,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:28:21+00:00",
+          "at": "2026-12-20T12:34:47+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -3995,19 +3996,19 @@
       "social_text": "Free Music API for Developers: Free Tools, Real Trade-offs\n\nMost 'complete guides' to free music api for developers pad the word count with ads. This one is different: every recommendation below runs on a free tier, an open-source project, or both. If a recommendation ever...\n\nWhat does Free Music API for Developers cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#freeapi #github #dataapi\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-music-api-for-developers.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:28:25+00:00",
+          "at": "2026-12-20T12:34:51+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:28:25+00:00",
+          "at": "2026-12-20T12:34:51+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:28:25+00:00",
+          "at": "2026-12-20T12:34:51+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4019,7 +4020,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:28:25+00:00",
+          "at": "2026-12-20T12:34:51+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4035,19 +4036,19 @@
       "social_text": "How to Get Free LLM API Key for Students Without Spending a Dollar\n\nMost 'complete guides' to free llm api key for students pad the word count with ads. This one is different: every recommendation below runs on a free tier, an open-source project, or both. If a recommendation ever...\n\nFree LLM API Key for Students: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written\u2026\n\n#freeapi #ai #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-key-for-students.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:28:29+00:00",
+          "at": "2026-12-20T12:34:55+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:28:29+00:00",
+          "at": "2026-12-20T12:34:55+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:28:29+00:00",
+          "at": "2026-12-20T12:34:55+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4059,7 +4060,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:28:29+00:00",
+          "at": "2026-12-20T12:34:55+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4075,19 +4076,19 @@
       "social_text": "Free Sms API for Developers \u2014 What Actually Works in 2026\n\nLet's be honest: the internet is full of posts that pretend free sms api for developers is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options that...\n\nWhat does Free Sms API for Developers cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#freeapi #github #automation\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-sms-api-for-developers.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:28:33+00:00",
+          "at": "2026-12-20T12:34:59+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:28:33+00:00",
+          "at": "2026-12-20T12:34:59+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:28:33+00:00",
+          "at": "2026-12-20T12:34:59+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4099,7 +4100,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:28:33+00:00",
+          "at": "2026-12-20T12:34:59+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4115,19 +4116,19 @@
       "social_text": "Open Source Notion Alternative: Free Tools, Real Trade-offs\n\nThis is the kind of post The Free Stack exists to write: a practical, no-fluff guide to open source notion alternative, assembled from free tiers, open-source projects and endpoints that ask for no API key at all.\n\nWhat does Open Source Notion Alternative cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#opensource #selfhost #productivity\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/open-source-notion-alternative.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:28:37+00:00",
+          "at": "2026-12-20T12:35:03+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:28:37+00:00",
+          "at": "2026-12-20T12:35:03+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:28:37+00:00",
+          "at": "2026-12-20T12:35:03+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4139,7 +4140,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:28:37+00:00",
+          "at": "2026-12-20T12:35:03+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4155,19 +4156,19 @@
       "social_text": "The Complete Guide to Gemini API Free Tier Models (2026)\n\nYou don't need a budget to get good at gemini api free tier models. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and fact-checked by the...\n\nWhat does Gemini API Free Tier Models cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#ai #freeapi #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/gemini-api-free-tier-models.html (updated)",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:28:41+00:00",
+          "at": "2026-12-20T12:35:07+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:28:41+00:00",
+          "at": "2026-12-20T12:35:07+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:28:41+00:00",
+          "at": "2026-12-20T12:35:07+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4179,7 +4180,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:28:41+00:00",
+          "at": "2026-12-20T12:35:07+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4195,19 +4196,19 @@
       "social_text": "How to Get Cheapest Static Website Hosting Without Spending a Dollar\n\nLet's be honest: the internet is full of posts that pretend cheapest static website hosting is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options that...\n\nWhat does Cheapest Static Website Hosting cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives\u2026\n\n#hosting #freehosting #staticsites\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/cheapest-static-website-hosting.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:28:45+00:00",
+          "at": "2026-12-20T12:35:11+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:28:45+00:00",
+          "at": "2026-12-20T12:35:11+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:28:45+00:00",
+          "at": "2026-12-20T12:35:11+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4219,7 +4220,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:28:45+00:00",
+          "at": "2026-12-20T12:35:11+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4235,19 +4236,19 @@
       "social_text": "Telegram Bot API Status \u2014 What Actually Works in 2026\n\nIf you've been searching for telegram bot api status, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years ago. This one is...\n\nWhat does Telegram Bot API Status cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026\n\n#socialmedia #freeapi #opensource\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/telegram-bot-api-status.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:28:49+00:00",
+          "at": "2026-12-20T12:35:15+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:28:49+00:00",
+          "at": "2026-12-20T12:35:15+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:28:49+00:00",
+          "at": "2026-12-20T12:35:15+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4259,7 +4260,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:28:49+00:00",
+          "at": "2026-12-20T12:35:15+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4275,19 +4276,19 @@
       "social_text": "How to Get Python Web Scraping API Without Spending a Dollar\n\nIf you've been searching for python web scraping api, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years ago. This one is...\n\nWhat does Python Web Scraping API cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026\n\n#python #scraping #opensource\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/python-web-scraping-api.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:28:53+00:00",
+          "at": "2026-12-20T12:35:19+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:28:53+00:00",
+          "at": "2026-12-20T12:35:19+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:28:53+00:00",
+          "at": "2026-12-20T12:35:19+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4299,7 +4300,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:28:53+00:00",
+          "at": "2026-12-20T12:35:19+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4315,19 +4316,19 @@
       "social_text": "Open Source Word Alternatives \u2014 What Actually Works in 2026\n\nIf you've been searching for open source word alternatives, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years ago. This one...\n\nOpen Source Word Alternatives: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written\u2026\n\n#opensource #selfhost #automation\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/open-source-word-alternatives.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:28:57+00:00",
+          "at": "2026-12-20T12:35:23+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:28:57+00:00",
+          "at": "2026-12-20T12:35:23+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:28:57+00:00",
+          "at": "2026-12-20T12:35:23+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4339,7 +4340,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:28:57+00:00",
+          "at": "2026-12-20T12:35:23+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4355,19 +4356,19 @@
       "social_text": "The Complete Guide to Github Actions Scheduled Workflow (2026)\n\nLet's be honest: the internet is full of posts that pretend github actions scheduled workflow is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options...\n\nGithub Actions Scheduled Workflow: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter\u2026\n\n#github #freeapi #cron\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/github-actions-scheduled-workflow.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:29:01+00:00",
+          "at": "2026-12-20T12:35:27+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:29:01+00:00",
+          "at": "2026-12-20T12:35:27+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:29:01+00:00",
+          "at": "2026-12-20T12:35:27+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4379,7 +4380,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:29:01+00:00",
+          "at": "2026-12-20T12:35:27+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4395,19 +4396,19 @@
       "social_text": "Best Free Hosting for Static Website \u2014 What Actually Works in 2026\n\nIf you've been searching for best free hosting for static website, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years ago....\n\nBest Free Hosting for Static Website: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter\u2026\n\n#staticsites #hosting #freehosting\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/best-free-hosting-for-static-website.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:29:05+00:00",
+          "at": "2026-12-20T12:35:31+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:29:05+00:00",
+          "at": "2026-12-20T12:35:31+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:29:05+00:00",
+          "at": "2026-12-20T12:35:31+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4419,7 +4420,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:29:05+00:00",
+          "at": "2026-12-20T12:35:31+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4435,19 +4436,19 @@
       "social_text": "Open Source Notion Alternative Self Hosted \u2014 What Actually Works in 2026\n\nYou don't need a budget to get good at open source notion alternative self hosted. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and...\n\nOpen Source Notion Alternative Self Hosted: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that\u2026\n\n#opensource #selfhost #productivity\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/open-source-notion-alternative-self-hosted.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:29:09+00:00",
+          "at": "2026-12-20T12:35:35+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:29:09+00:00",
+          "at": "2026-12-20T12:35:35+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:29:09+00:00",
+          "at": "2026-12-20T12:35:35+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4459,7 +4460,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:29:09+00:00",
+          "at": "2026-12-20T12:35:35+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4475,19 +4476,19 @@
       "social_text": "Cloudflare Pages Free \u2014 What Actually Works in 2026\n\nHere's the premise: cloudflare pages free should cost nothing to get started. Between open-source projects, free API tiers and self-hostable tools, it can. Below is the working setup we actually use, plus the gotchas...\n\nWhat does Cloudflare Pages Free cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and honest\u2026\n\n#freehosting #hosting #staticsites\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/cloudflare-pages-free.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:29:13+00:00",
+          "at": "2026-12-20T12:35:39+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:29:13+00:00",
+          "at": "2026-12-20T12:35:39+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:29:13+00:00",
+          "at": "2026-12-20T12:35:39+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4499,7 +4500,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:29:13+00:00",
+          "at": "2026-12-20T12:35:39+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4515,19 +4516,19 @@
       "social_text": "Github Actions Events That Trigger Workflows: A Practical Field Guide\n\nHere's the premise: github actions events that trigger workflows should cost nothing to get started. Between open-source projects, free API tiers and self-hostable tools, it can. Below is the working setup we...\n\nWhat does Github Actions Events That Trigger Workflows cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source\u2026\n\n#github #freeapi #seo\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/github-actions-events-that-trigger-workflows.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:29:17+00:00",
+          "at": "2026-12-20T12:35:43+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:29:17+00:00",
+          "at": "2026-12-20T12:35:43+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:29:17+00:00",
+          "at": "2026-12-20T12:35:43+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4539,7 +4540,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:29:17+00:00",
+          "at": "2026-12-20T12:35:43+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4555,19 +4556,19 @@
       "social_text": "Telegram Bot API Server \u2014 What Actually Works in 2026\n\nThis is the kind of post The Free Stack exists to write: a practical, no-fluff guide to telegram bot api server, assembled from free tiers, open-source projects and endpoints that ask for no API key at all.\n\nTelegram Bot API Server: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#freeapi #socialmedia #opensource\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/telegram-bot-api-server.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:29:21+00:00",
+          "at": "2026-12-20T12:35:47+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:29:21+00:00",
+          "at": "2026-12-20T12:35:47+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:29:21+00:00",
+          "at": "2026-12-20T12:35:47+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4579,7 +4580,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:29:21+00:00",
+          "at": "2026-12-20T12:35:47+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4595,19 +4596,19 @@
       "social_text": "Free Static HTML Hosting \u2014 What Actually Works in 2026\n\nIf you've been searching for free static html hosting, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years ago. This one is...\n\nWhat does Free Static HTML Hosting cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#staticsites #hosting #freehosting\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-static-html-hosting.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:29:25+00:00",
+          "at": "2026-12-20T12:35:51+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:29:25+00:00",
+          "at": "2026-12-20T12:35:51+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:29:25+00:00",
+          "at": "2026-12-20T12:35:51+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4619,7 +4620,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:29:25+00:00",
+          "at": "2026-12-20T12:35:51+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4635,19 +4636,19 @@
       "social_text": "Free API for Developers AI \u2014 What Actually Works in 2026\n\nLet's be honest: the internet is full of posts that pretend free api for developers ai is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options that...\n\nFree API for Developers AI: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#llm #freeapi #ai\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-api-for-developers-ai.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:29:29+00:00",
+          "at": "2026-12-20T12:35:55+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:29:29+00:00",
+          "at": "2026-12-20T12:35:55+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:29:29+00:00",
+          "at": "2026-12-20T12:35:55+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4659,7 +4660,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:29:29+00:00",
+          "at": "2026-12-20T12:35:55+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4675,19 +4676,19 @@
       "social_text": "Open Source Notion Alternatives: Free Tools, Real Trade-offs\n\nLet's be honest: the internet is full of posts that pretend open source notion alternatives is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options that...\n\nOpen Source Notion Alternatives: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written\u2026\n\n#selfhost #opensource #productivity\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/open-source-notion-alternatives.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:29:33+00:00",
+          "at": "2026-12-20T12:35:59+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:29:33+00:00",
+          "at": "2026-12-20T12:35:59+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:29:33+00:00",
+          "at": "2026-12-20T12:35:59+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4699,7 +4700,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:29:33+00:00",
+          "at": "2026-12-20T12:35:59+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4715,19 +4716,19 @@
       "social_text": "The Complete Guide to Free SEO Tools for Website Audit (2026)\n\nThis is the kind of post The Free Stack exists to write: a practical, no-fluff guide to free seo tools for website audit, assembled from free tiers, open-source projects and endpoints that ask for no API key at all.\n\nFree SEO Tools for Website Audit: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written\u2026\n\n#seo #freeapi #github\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-seo-tools-for-website-audit.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:29:37+00:00",
+          "at": "2026-12-20T12:36:03+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:29:37+00:00",
+          "at": "2026-12-20T12:36:03+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:29:37+00:00",
+          "at": "2026-12-20T12:36:03+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4739,7 +4740,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:29:37+00:00",
+          "at": "2026-12-20T12:36:03+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4755,19 +4756,19 @@
       "social_text": "The Complete Guide to Free AI API for Developers (2026)\n\nLet's be honest: the internet is full of posts that pretend free ai api for developers is complicated. It isn't. What's actually complicated is separating the free options that hold up from the free options that...\n\nFree AI API for Developers: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#freeapi #llm #ai\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-ai-api-for-developers.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:29:41+00:00",
+          "at": "2026-12-20T12:36:07+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:29:41+00:00",
+          "at": "2026-12-20T12:36:07+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:29:41+00:00",
+          "at": "2026-12-20T12:36:07+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4779,7 +4780,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:29:41+00:00",
+          "at": "2026-12-20T12:36:07+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4795,19 +4796,19 @@
       "social_text": "The Complete Guide to Gemini API Free Tier Model Name (2026)\n\nHere's the premise: gemini api free tier model name should cost nothing to get started. Between open-source projects, free API tiers and self-hostable tools, it can. Below is the working setup we actually use, plus...\n\nWhat does Gemini API Free Tier Model Name cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives\u2026\n\n#freeapi #ai #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/gemini-api-free-tier-model-name.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:29:49+00:00",
+          "at": "2026-12-20T12:36:11+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:29:49+00:00",
+          "at": "2026-12-20T12:36:11+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:29:49+00:00",
+          "at": "2026-12-20T12:36:11+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4819,7 +4820,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:29:49+00:00",
+          "at": "2026-12-20T12:36:11+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4835,19 +4836,19 @@
       "social_text": "Free Web Hosting for Static Pages: Free Tools, Real Trade-offs\n\nHere's the premise: free web hosting for static pages should cost nothing to get started. Between open-source projects, free API tiers and self-hostable tools, it can. Below is the working setup we actually use, plus...\n\nWhat does Free Web Hosting for Static Pages cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives\u2026\n\n#staticsites #freehosting #hosting\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-web-hosting-for-static-pages.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:29:53+00:00",
+          "at": "2026-12-20T12:36:15+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:29:53+00:00",
+          "at": "2026-12-20T12:36:15+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:29:53+00:00",
+          "at": "2026-12-20T12:36:15+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4859,7 +4860,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:29:53+00:00",
+          "at": "2026-12-20T12:36:15+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4875,19 +4876,19 @@
       "social_text": "The Complete Guide to Free LLM API No Credit Card (2026)\n\nMost 'complete guides' to free llm api no credit card pad the word count with ads. This one is different: every recommendation below runs on a free tier, an open-source project, or both. If a recommendation ever...\n\nWhat does Free LLM API No Credit Card cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#freeapi #ai #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-no-credit-card.html (updated)",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:29:57+00:00",
+          "at": "2026-12-20T12:36:19+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:29:57+00:00",
+          "at": "2026-12-20T12:36:19+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:29:57+00:00",
+          "at": "2026-12-20T12:36:19+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4899,7 +4900,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:29:57+00:00",
+          "at": "2026-12-20T12:36:19+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4915,19 +4916,19 @@
       "social_text": "The Complete Guide to Free LLM API No Credit Card (2026)\n\nMost 'complete guides' to free llm api no credit card pad the word count with ads. This one is different: every recommendation below runs on a free tier, an open-source project, or both. If a recommendation ever...\n\nWhat does Free LLM API No Credit Card cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#freeapi #ai #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-no-credit-card.html (updated)",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:30:01+00:00",
+          "at": "2026-12-20T12:36:23+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:30:01+00:00",
+          "at": "2026-12-20T12:36:23+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:30:01+00:00",
+          "at": "2026-12-20T12:36:23+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4939,7 +4940,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:30:01+00:00",
+          "at": "2026-12-20T12:36:23+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4955,19 +4956,19 @@
       "social_text": "Free LLM API Github Claude: A Practical Field Guide\n\nIf you've been searching for free llm api github claude, you've probably noticed two kinds of advice: paid tools that open with a soft upsell, and abandoned blog posts that stopped being true years ago. This one is...\n\nFree LLM API Github Claude: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026\n\n#freeapi #ai #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-github-claude.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:30:05+00:00",
+          "at": "2026-12-20T12:36:27+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:30:05+00:00",
+          "at": "2026-12-20T12:36:27+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:30:05+00:00",
+          "at": "2026-12-20T12:36:27+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -4979,7 +4980,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:30:05+00:00",
+          "at": "2026-12-20T12:36:27+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -4995,19 +4996,19 @@
       "social_text": "The Complete Guide to Free LLM API No Credit Card (2026)\n\nMost 'complete guides' to free llm api no credit card pad the word count with ads. This one is different: every recommendation below runs on a free tier, an open-source project, or both. If a recommendation ever...\n\nWhat does Free LLM API No Credit Card cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#freeapi #ai #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-no-credit-card.html (updated)",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:30:09+00:00",
+          "at": "2026-12-20T12:36:31+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:30:09+00:00",
+          "at": "2026-12-20T12:36:31+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:30:09+00:00",
+          "at": "2026-12-20T12:36:31+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -5019,7 +5020,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:30:09+00:00",
+          "at": "2026-12-20T12:36:31+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -5035,19 +5036,19 @@
       "social_text": "The Complete Guide to Free LLM API No Credit Card (2026)\n\nMost 'complete guides' to free llm api no credit card pad the word count with ads. This one is different: every recommendation below runs on a free tier, an open-source project, or both. If a recommendation ever...\n\nWhat does Free LLM API No Credit Card cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#freeapi #ai #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-no-credit-card.html (updated)",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:30:13+00:00",
+          "at": "2026-12-20T12:36:35+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:30:13+00:00",
+          "at": "2026-12-20T12:36:35+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:30:13+00:00",
+          "at": "2026-12-20T12:36:35+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -5059,7 +5060,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:30:13+00:00",
+          "at": "2026-12-20T12:36:35+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -5075,19 +5076,19 @@
       "social_text": "Free LLM API Github Tashfeen Ahmed on a $0 Budget: An Honest Walkthrough\n\nThis is the kind of post The Free Stack exists to write: a practical, no-fluff guide to free llm api github tashfeen ahmed, assembled from free tiers, open-source projects and endpoints that ask for no API key at all.\n\nWhat does Free LLM API Github Tashfeen Ahmed cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives\u2026\n\n#freeapi #ai #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-github-tashfeen-ahmed.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:30:17+00:00",
+          "at": "2026-12-20T12:36:39+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:30:17+00:00",
+          "at": "2026-12-20T12:36:39+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:30:17+00:00",
+          "at": "2026-12-20T12:36:39+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -5099,7 +5100,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:30:17+00:00",
+          "at": "2026-12-20T12:36:39+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -5115,19 +5116,19 @@
       "social_text": "Free LLM API How to Install on Claude on a $0 Budget: An Honest Walkthrough\n\nYou don't need a budget to get good at free llm api how to install on claude. You need a map of the free tools, and an honest read on the trade-offs between them. Here's that map \u2014 researched, written and...\n\nFree LLM API How to Install on Claude: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter\u2026\n\n#freeapi #ai #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-how-to-install-on-claude.html",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:30:21+00:00",
+          "at": "2026-12-20T12:36:43+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:30:21+00:00",
+          "at": "2026-12-20T12:36:43+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:30:21+00:00",
+          "at": "2026-12-20T12:36:43+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -5139,7 +5140,7 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:30:21+00:00",
+          "at": "2026-12-20T12:36:43+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
@@ -5155,19 +5156,19 @@
       "social_text": "The Complete Guide to Free LLM API No Credit Card (2026)\n\nMost 'complete guides' to free llm api no credit card pad the word count with ads. This one is different: every recommendation below runs on a free tier, an open-source project, or both. If a recommendation ever...\n\nWhat does Free LLM API No Credit Card cost in 2026 (spoiler: nothing), and how do you set it up properly? Covers free tiers, open-source alternatives and\u2026\n\n#freeapi #ai #llm\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-llm-api-no-credit-card.html (updated)",
       "status": {
         "bluesky": {
-          "at": "2026-12-19T12:30:25+00:00",
+          "at": "2026-12-20T12:36:47+00:00",
           "attempts": 0,
           "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
           "state": "skipped"
         },
         "discord": {
-          "at": "2026-12-19T12:30:25+00:00",
+          "at": "2026-12-20T12:36:47+00:00",
           "attempts": 0,
           "message": "DISCORD_WEBHOOK_URL not set",
           "state": "skipped"
         },
         "mastodon": {
-          "at": "2026-12-19T12:30:25+00:00",
+          "at": "2026-12-20T12:36:47+00:00",
           "attempts": 0,
           "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
           "state": "skipped"
@@ -5179,13 +5180,53 @@
           "state": "posted"
         },
         "telegram": {
-          "at": "2026-12-19T12:30:25+00:00",
+          "at": "2026-12-20T12:36:47+00:00",
           "attempts": 0,
           "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
           "state": "skipped"
         }
       },
       "title": "The Complete Guide to Free LLM API No Credit Card (2026)"
+    },
+    {
+      "created": "2026-12-20T12:30:27+00:00",
+      "id": "free-seo-tools-for-website-audit:updated-2026-12-20T12:30:27+00:00",
+      "kind": "updated",
+      "post_slug": "free-seo-tools-for-website-audit",
+      "social_text": "The Complete Guide to Free SEO Tools for Website Audit (2026)\n\nHere's the premise: free seo tools for website audit should cost nothing to get started. Between open-source projects, free API tiers and self-hostable tools, it can. Below is the working setup we actually use, plus...\n\nFree SEO Tools for Website Audit: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written\u2026\n\n#seo #freeapi #github\nhttps://abhishekghosh19.github.io/Abhishek-s-Repository-/autopilot-blog/site/posts/free-seo-tools-for-website-audit.html (updated)",
+      "status": {
+        "bluesky": {
+          "at": "2026-12-20T12:36:51+00:00",
+          "attempts": 0,
+          "message": "BSKY_HANDLE/BSKY_APP_PASSWORD not set",
+          "state": "skipped"
+        },
+        "discord": {
+          "at": "2026-12-20T12:36:51+00:00",
+          "attempts": 0,
+          "message": "DISCORD_WEBHOOK_URL not set",
+          "state": "skipped"
+        },
+        "mastodon": {
+          "at": "2026-12-20T12:36:51+00:00",
+          "attempts": 0,
+          "message": "MASTODON_INSTANCE/MASTODON_ACCESS_TOKEN not set",
+          "state": "skipped"
+        },
+        "rss": {
+          "at": "2026-12-20T12:36:51+00:00",
+          "attempts": 1,
+          "message": "listed in feed.xml (built into the site)",
+          "state": "posted"
+        },
+        "telegram": {
+          "at": "2026-12-20T12:36:51+00:00",
+          "attempts": 0,
+          "message": "TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set",
+          "state": "skipped"
+        }
+      },
+      "title": "The Complete Guide to Free SEO Tools for Website Audit (2026)"
     }
   ],
   "version": 1

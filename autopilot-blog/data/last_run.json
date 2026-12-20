@@ -1,18 +1,12 @@
 {
-  "at": "2026-12-19T12:23:44+00:00",
+  "at": "2026-12-20T12:30:12+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
-  "new_keywords": [
-    "free llm api github tashfeen ahmed",
-    "free llm api how to install on claude"
-  ],
-  "published": [
-    "free-llm-api-github-tashfeen-ahmed",
-    "free-llm-api-how-to-install-on-claude"
-  ],
+  "new_keywords": [],
+  "published": [],
   "refreshed": [
-    "free-llm-api-no-credit-card"
+    "free-seo-tools-for-website-audit"
   ],
   "audits": {
     "best-free-hosting-for-static-website": 89,
@@ -446,10 +440,6 @@
       "channels": {}
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-12-15T01:59:39+00:00",
-      "channels": {}
-    },
-    {
       "id": "gemini-api-free-tier-model-name:published-2026-12-16T02:26:10+00:00",
       "channels": {}
     },
@@ -479,18 +469,18 @@
     },
     {
       "id": "free-llm-api-github-tashfeen-ahmed:published-2026-12-19T12:24:01+00:00",
-      "channels": {
-        "rss": "ok (listed in feed.xml (built into the site))"
-      }
+      "channels": {}
     },
     {
       "id": "free-llm-api-how-to-install-on-claude:published-2026-12-19T12:24:01+00:00",
-      "channels": {
-        "rss": "ok (listed in feed.xml (built into the site))"
-      }
+      "channels": {}
     },
     {
       "id": "free-llm-api-no-credit-card:updated-2026-12-19T12:24:01+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-seo-tools-for-website-audit:updated-2026-12-20T12:30:27+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
