@@ -1,12 +1,16 @@
 {
-  "at": "2026-12-22T14:13:46+00:00",
+  "at": "2026-12-23T13:57:22+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
-  "new_keywords": [],
-  "published": [],
+  "new_keywords": [
+    "free weather api australia"
+  ],
+  "published": [
+    "free-weather-api-australia"
+  ],
   "refreshed": [
-    "free-llm-api-no-credit-card"
+    "free-api-for-developers-ai"
   ],
   "audits": {
     "best-free-hosting-for-static-website": 89,
@@ -52,6 +56,7 @@
     "free-sms-api-for-developers": 100,
     "free-static-file-hosting-sites": 100,
     "free-static-html-hosting": 100,
+    "free-weather-api-australia": 89,
     "free-weather-api-for-commercial-use": 89,
     "free-weather-api-for-developers": 78,
     "free-weather-api-key-without-login": 89,
@@ -449,10 +454,6 @@
       "channels": {}
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-12-16T17:21:13+00:00",
-      "channels": {}
-    },
-    {
       "id": "free-llm-api-github-claude:published-2026-12-17T13:19:23+00:00",
       "channels": {}
     },
@@ -490,14 +491,24 @@
     },
     {
       "id": "free-llm-api-no-credit-card:updated-2026-12-22T14:14:03+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-weather-api-australia:published-2026-12-23T13:57:35+00:00",
+      "channels": {
+        "rss": "ok (listed in feed.xml (built into the site))"
+      }
+    },
+    {
+      "id": "free-api-for-developers-ai:updated-2026-12-23T13:57:35+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     }
   ],
   "build": {
-    "pages": 203,
-    "posts": 85,
+    "pages": 205,
+    "posts": 86,
     "site_dir": "/home/runner/work/Abhishek-s-Repository-/Abhishek-s-Repository-/autopilot-blog/site"
   },
   "errors": []
