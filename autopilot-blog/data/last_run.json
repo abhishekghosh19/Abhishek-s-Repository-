@@ -1,16 +1,12 @@
 {
-  "at": "2026-12-23T13:57:22+00:00",
+  "at": "2026-12-24T13:59:53+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
-  "new_keywords": [
-    "free weather api australia"
-  ],
-  "published": [
-    "free-weather-api-australia"
-  ],
+  "new_keywords": [],
+  "published": [],
   "refreshed": [
-    "free-api-for-developers-ai"
+    "free-llm-api-no-credit-card"
   ],
   "audits": {
     "best-free-hosting-for-static-website": 89,
@@ -495,12 +491,14 @@
     },
     {
       "id": "free-weather-api-australia:published-2026-12-23T13:57:35+00:00",
-      "channels": {
-        "rss": "ok (listed in feed.xml (built into the site))"
-      }
+      "channels": {}
     },
     {
       "id": "free-api-for-developers-ai:updated-2026-12-23T13:57:35+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-24T14:00:08+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
