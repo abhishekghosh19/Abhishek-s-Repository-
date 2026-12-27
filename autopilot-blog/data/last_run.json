@@ -1,10 +1,14 @@
 {
-  "at": "2026-12-26T13:19:36+00:00",
+  "at": "2026-12-27T13:29:37+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
-  "new_keywords": [],
-  "published": [],
+  "new_keywords": [
+    "telegram bot api docs"
+  ],
+  "published": [
+    "telegram-bot-api-docs"
+  ],
   "refreshed": [
     "free-llm-api-no-credit-card"
   ],
@@ -84,6 +88,7 @@
     "python-web-scraping-library": 100,
     "python-web-scraping-tutorial": 100,
     "self-hosted-rss-feed": 100,
+    "telegram-bot-api-docs": 100,
     "telegram-bot-api-documentation": 89,
     "telegram-bot-api-free": 100,
     "telegram-bot-api-getupdates": 100,
@@ -462,10 +467,6 @@
       "channels": {}
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-12-19T12:24:01+00:00",
-      "channels": {}
-    },
-    {
       "id": "free-seo-tools-for-website-audit:updated-2026-12-20T12:30:27+00:00",
       "channels": {}
     },
@@ -499,14 +500,24 @@
     },
     {
       "id": "free-llm-api-no-credit-card:updated-2026-12-26T13:19:48+00:00",
+      "channels": {}
+    },
+    {
+      "id": "telegram-bot-api-docs:published-2026-12-27T13:29:53+00:00",
+      "channels": {
+        "rss": "ok (listed in feed.xml (built into the site))"
+      }
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-27T13:29:53+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
     }
   ],
   "build": {
-    "pages": 205,
-    "posts": 86,
+    "pages": 207,
+    "posts": 87,
     "site_dir": "/home/runner/work/Abhishek-s-Repository-/Abhishek-s-Repository-/autopilot-blog/site"
   },
   "errors": []

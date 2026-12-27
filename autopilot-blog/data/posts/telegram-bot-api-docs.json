@@ -1,0 +1,115 @@
+{
+  "slug": "telegram-bot-api-docs",
+  "title": "How to Get Telegram Bot API Docs Without Spending a Dollar",
+  "meta_description": "Telegram Bot API Docs: practical, no-fluff guidance on the free and open options \u2014 the tools, the limits, and the trade-offs that matter. Written and\u2026",
+  "intro": [
+    "Most 'complete guides' to telegram bot api docs pad the word count with ads. This one is different: every recommendation below runs on a free tier, an open-source project, or both. If a recommendation ever costs money, we say so in plain words.",
+    "We'll walk through Telegram Bot API, Bluesky At Protocol, Mastodon API, and Keep a changelog \u2014 and finish with the questions people actually ask, so you can check before you buy anything. You shouldn't have to buy anything."
+  ],
+  "sections": [
+    {
+      "heading": "Telegram Bot API",
+      "paragraphs": [
+        "Here's the part most people get wrong. The Telegram Bot API is free, HTTP-based and needs nothing but a token from @BotFather.",
+        "So what does that look like when you're actually doing it? Create a bot in one message, then send and receive messages, create channels, and drive webhooks entirely over plain HTTPS. It is the cheapest 'social media' channel a self-publishing site can own, and this blog posts to it when a token is configured.",
+        "The links in the sources section go straight to the primary docs."
+      ],
+      "bullets": [
+        "Message @BotFather and /newbot to get a token",
+        "Send messages with POST /bot<token>/sendMessage",
+        "Optionally set a webhook with setWebhook for incoming events"
+      ],
+      "source": {
+        "title": "Telegram Bot API documentation",
+        "url": "https://core.telegram.org/bots/api"
+      }
+    },
+    {
+      "heading": "Bluesky At Protocol",
+      "paragraphs": [
+        "Skip the fluff and start here: Bluesky runs on the open AT Protocol, whose public API is free \u2014 an account plus an app password is all a bot needs to post.",
+        "Which, in day-to-day terms, means: createSession returns an access token, and app.bsky.feed.post publishes a post. No middleman, no paid 'basic tier' for your own account's posting, and the protocol is openly specified so the implementation is boring in the best way.",
+        "If you only do one thing today, make it this one."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "Bluesky AT Protocol documentation",
+        "url": "https://docs.bsky.app/"
+      }
+    },
+    {
+      "heading": "Mastodon API",
+      "paragraphs": [
+        "First, the thing that actually matters: Mastodon's API is free and fully documented \u2014 any instance lets you register an app and post programmatically.",
+        "Which, in day-to-day terms, means: Create an app in your instance's developer settings, exchange it for a token, and the REST API handles statuses, follows and search. Because the whole platform is open source and federated, posting to it costs nothing and can point at an instance you run yourself.",
+        "If you only do one thing today, make it this one."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "Mastodon API documentation",
+        "url": "https://docs.joinmastodon.org/api/"
+      }
+    },
+    {
+      "heading": "Keep a changelog",
+      "paragraphs": [
+        "The foundation looks like this: Write down what you changed and why, even for experiments you might throw away.",
+        "The upshot: A dated note beats a vague memory every single time \u2014 it's how an autonomous blog like this one tracks its own edits, and it's how you will know in six months why the setup is the way it is.",
+        "No signup wall, no credit card \u2014 just a README and some patience."
+      ],
+      "bullets": [],
+      "source": {
+        "title": "",
+        "url": ""
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much do I need to know before trying telegram bot api docs?",
+      "answer": "Mostly, yes. The Telegram Bot API is free, HTTP-based and needs nothing but a token from @BotFather. The catch is usually scale or politeness: rate limits, bandwidth caps, or the fine print of the free tier."
+    },
+    {
+      "question": "What would you do first if you only had one free afternoon?",
+      "answer": "Mastodon's API is free and fully documented \u2014 any instance lets you register an app and post programmatically. Treat that as the working assumption and re-check the docs once a quarter."
+    },
+    {
+      "question": "Can I keep this free forever, or is it a trial?",
+      "answer": "Mastodon's API is free and fully documented \u2014 any instance lets you register an app and post programmatically. Treat that as the working assumption and re-check the docs once a quarter."
+    }
+  ],
+  "takeaways": [
+    "The Telegram Bot API is free, HTTP-based and needs nothing but a token from @BotFather. That one fact covers most of the confusion around telegram bot api docs.",
+    "Remember: Bluesky runs on the open AT Protocol, whose public API is free \u2014 an account plus an app password is all a bot needs to post.",
+    "Don't forget \u2014 Mastodon's API is free and fully documented \u2014 any instance lets you register an app and post programmatically."
+  ],
+  "tags": [
+    "free-api",
+    "social-media",
+    "open-source",
+    "bots"
+  ],
+  "keywords": [
+    "telegram bot api docs",
+    "telegram bot api"
+  ],
+  "sources": [
+    {
+      "title": "Telegram Bot API documentation",
+      "url": "https://core.telegram.org/bots/api"
+    },
+    {
+      "title": "Bluesky AT Protocol documentation",
+      "url": "https://docs.bsky.app/"
+    },
+    {
+      "title": "Mastodon API documentation",
+      "url": "https://docs.joinmastodon.org/api/"
+    }
+  ],
+  "created": "2026-12-27T13:29:53+00:00",
+  "updated": "2026-12-27T13:29:53+00:00",
+  "backend": "template",
+  "words": 666,
+  "reading_time": 3
+}
