@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-28T16:51:52+00:00",
+  "at": "2026-12-29T15:09:01+00:00",
   "site": "The Free Stack",
   "research_mode": "online",
   "researched": 60,
@@ -471,10 +471,6 @@
       "channels": {}
     },
     {
-      "id": "free-llm-api-no-credit-card:updated-2026-12-22T14:14:03+00:00",
-      "channels": {}
-    },
-    {
       "id": "free-weather-api-australia:published-2026-12-23T13:57:35+00:00",
       "channels": {}
     },
@@ -504,6 +500,10 @@
     },
     {
       "id": "free-llm-api-no-credit-card:updated-2026-12-28T16:52:17+00:00",
+      "channels": {}
+    },
+    {
+      "id": "free-llm-api-no-credit-card:updated-2026-12-29T15:09:18+00:00",
       "channels": {
         "rss": "ok (listed in feed.xml (built into the site))"
       }
